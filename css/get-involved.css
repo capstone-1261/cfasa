@@ -1572,6 +1572,8 @@ main {
     border-radius: 20px;
     border: 1px solid var(--Cyan-CFASA, #62C6C6);
     background: #FFF;
+    margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .careers-cta-text-info {
@@ -1629,7 +1631,6 @@ main {
 .council-container {
     display: flex;
     flex-direction: column;
-
     gap: 32px;
     align-self: stretch;
 }
@@ -1640,6 +1641,7 @@ main {
     gap: 32px;
     align-self: stretch;
     margin: 0 auto;
+    padding: 32px;
 }
 
 .council-info-blocks-text {
@@ -1696,6 +1698,8 @@ main {
     border: 1px solid var(--Cyan-CFASA, #62C6C6);
     background: #FFF;
     margin: 0 auto;
+    box-sizing: border-box;
+    margin-inline: 0 !important;
 }
 
 .council-cta-text-info {

@@ -30,7 +30,7 @@
             <p>We pride ourselves on being responsive to the needs of our community. The need for exceptional autism services across Alberta is growing, and so are we!</p>
         </div>
         <div class="careers-head-image">
-            /* image goes here */
+            <img src="<?php echo get_template_directory_uri(); ?>/img/activity-time.png" alt="An adult doing an activity with a child, representing a their career.">
         </div>  
     </section>
 
