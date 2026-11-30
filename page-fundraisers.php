@@ -32,16 +32,88 @@
             <img src="<?php echo get_template_directory_uri(); ?>/img/team-fundraiser.png" alt="An image of someone giving a gift">
         </div> 
     </section>
-    
+
     <section class="fundraiser-gallery">
-            <h2>OUR FUNDRAISING EVENTS</h2>
+        <h2>OUR FUNDRAISING EVENTS</h2>
        
-        <div class="fundraising-events-cards">
-    
-            /* ACF can be used and go here */
-    
+    <?php
+    $args = array(
+        'post_type'      => 'fundraising-event',
+        'posts_per_page' => -1,
+        'post_status'    => 'publish'
+    );
+
+    $fundraising_events = new WP_Query($args);
+
+    if ($fundraising_events->have_posts()) :
+    ?>
+
+        <div class="fundraising-event-cards">
+
+            <?php
+            while ($fundraising_events->have_posts()) :
+                $fundraising_events->the_post();
+
+                $title = get_field('title');
+                $description = get_field('description');
+                $call_to_action_text = get_field('call_to_action_text');
+                $event_image = get_field('event_image');
+                $bottom_banner_image = get_field('bottom_banner_image');
+            ?>
+
+                <article class="fundraising-event-card">
+
+                    <div class="fundraising-event-card-main">
+
+                        <div class="fundraising-event-card-content">
+
+                            <h2 class="fundraising-event-card-title">
+                                <?php echo esc_html($title); ?>
+                            </h2>
+
+                            <div class="fundraising-event-card-description">
+                                <?php echo wp_kses_post($description); ?>
+                            </div>
+
+                            <p class="fundraising-event-card-cta">
+                                <?php echo esc_html($call_to_action_text); ?>
+                            </p>
+
+                        </div>
+
+                        <?php if ($event_image) : ?>
+                            <div class="fundraising-event-card-image">
+                                <img
+                                    src="<?php echo esc_url(is_array($event_image) ? $event_image['url'] : $event_image); ?>"
+                                    alt="<?php echo esc_attr(is_array($event_image) && !empty($event_image['alt']) ? $event_image['alt'] : $title); ?>"
+                                >
+                            </div>
+                        <?php endif; ?>
+
+                    </div>
+
+                    <?php if ($bottom_banner_image) : ?>
+                        <div class="fundraising-event-card-banner">
+                            <img
+                                src="<?php echo esc_url(is_array($bottom_banner_image) ? $bottom_banner_image['url'] : $bottom_banner_image); ?>"
+                                alt="<?php echo esc_attr(is_array($bottom_banner_image) && !empty($bottom_banner_image['alt']) ? $bottom_banner_image['alt'] : $title); ?>"
+                            >
+                        </div>
+                    <?php endif; ?>
+
+                </article>
+
+            <?php endwhile; ?>
+
         </div>
-    </section>
+
+    <?php
+        wp_reset_postdata();
+
+    else :
+        echo '<p class="fundraising-event-empty">No fundraising events found.</p>';
+    endif;
+    ?>
     
     <section class="fundraising-cta-section">
         <h2>FUNDRAISE FOR THE CENTRE</h2>

@@ -165,3 +165,19 @@ function theme_enqueue_scripts() {
   );
 }
 add_action( 'wp_enqueue_scripts', 'theme_enqueue_scripts' );
+
+function cfasa_register_fundraising_event() {
+    register_post_type('fundraising-event', array(
+        'labels' => array(
+            'name' => 'Fundraising Events',
+            'singular_name' => 'Fundraising Event',
+        ),
+        'public' => true,
+        'has_archive' => true,
+        'show_in_rest' => true,
+        'menu_icon' => 'dashicons-calendar-alt',
+        'supports' => array('title', 'editor', 'thumbnail'),
+    ));
+}
+
+add_action('init', 'cfasa_register_fundraising_event');
