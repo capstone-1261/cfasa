@@ -9,7 +9,6 @@ main {
 
     color: var(--cyan-darker-legible-on-light-bg, #189696);
     /* Hero Subtitle */
-    font-family: Montserrat;
     font-size: 21px;
     font-style: normal;
     font-weight: 400;
@@ -64,7 +63,7 @@ main {
     align-self: stretch;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display Large */
-    font-family: Montserrat;
+
     font-size: 48px;
     font-style: normal;
     font-weight: 900;
@@ -109,7 +108,7 @@ main {
     color: var(--cyan-darker-legible-on-light-bg, #189696);
     align-self: stretch;
     /* Hero Subtitle */
-    font-family: Montserrat;
+
     font-size: 21px;
     font-style: normal;
     font-weight: 400;
@@ -177,7 +176,7 @@ main {
 .get-involved-card-text h2 {
     color: #FFF;
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -191,7 +190,7 @@ main {
 .get-involved-card-text p {
     color: #FFF;
     /* Small Condensed */
-    font-family: Arial;
+
     font-size: 13px;
     font-style: normal;
     font-weight: 400;
@@ -218,7 +217,7 @@ main {
     color: #EFF2F8;
 
     /* Button Label */
-    font-family: Montserrat;
+
     font-size: 14px;
     font-style: normal;
     font-weight: 700;
@@ -272,7 +271,7 @@ main {
 .donation-secondary-text h2 {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -284,7 +283,7 @@ main {
 .donation-secondary-text p {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -294,7 +293,7 @@ main {
 .bold {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 5 */
-    font-family: Montserrat;
+
     font-size: 15px;
     font-style: normal;
     font-weight: 600;
@@ -319,7 +318,7 @@ main {
     flex: 1 0 0;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display - Smaller */
-    font-family: Montserrat;
+
     font-size: 36px;
     font-style: normal;
     font-weight: 800;
@@ -354,7 +353,7 @@ main {
     color: var(--Navy-Blue-CFASA, #0C2542);
     text-align: center;
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -428,7 +427,7 @@ main {
     color: var(--Not-Quite-Black, #151D27);
     flex: 1 0 0;
     /* Heading 3 */
-    font-family: Montserrat;
+
     font-size: 18px;
     font-style: normal;
     font-weight: 700;
@@ -442,7 +441,7 @@ main {
     color: var(--Navy-Blue-CFASA, #0C2542);
     text-align: center;
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -454,7 +453,7 @@ main {
 .donate-info p {
     color: var(--Not-Quite-Black, #151D27);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -463,7 +462,7 @@ main {
 
 .donate-info-bold {
     color: var(--Not-Quite-Black, #151D27);
-    font-family: Arial;
+
     font-size: 20px;
     font-style: normal;
     font-weight: 700;
@@ -474,7 +473,7 @@ main {
 .donate-info span {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 700;
@@ -499,7 +498,7 @@ main {
     align-self: stretch;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display Large */
-    font-family: Montserrat;
+
     font-size: 48px;
     font-style: normal;
     font-weight: 900;
@@ -522,7 +521,7 @@ main {
     flex: 1 0 0;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display - Smaller */
-    font-family: Montserrat;
+
     font-size: 36px;
     font-style: normal;
     font-weight: 800;
@@ -536,7 +535,7 @@ main {
     flex: 1 0 0;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display - Smaller */
-    font-family: Montserrat;
+
     font-size: 36px;
     font-style: normal;
     font-weight: 800;
@@ -567,7 +566,7 @@ main {
 .sponsorships h3, .partnerships h3 {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 3 */
-    font-family: Montserrat;
+
     font-size: 18px;
     font-style: normal;
     font-weight: 700;
@@ -579,7 +578,7 @@ main {
 .sponsorships p, .partnerships p {
     color: var(--Not-Quite-Black, #151D27);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -617,7 +616,7 @@ main {
 .sponsorship-cta-intro h2 {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -630,7 +629,7 @@ main {
 .sponsorship-cta-intro p {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -653,7 +652,7 @@ main {
 
 .sponsorship-cta-contact-spec span {
     color: var(--Navy-Blue-CFASA, #0C2542);
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 700;
@@ -671,7 +670,7 @@ main {
     width: 100%;
     color: var(--White, #FCFDFE);
     /* Button Label */
-    font-family: Montserrat;
+
     font-size: 14px;
     font-style: normal;
     font-weight: 700;
@@ -695,7 +694,7 @@ main {
     align-self: stretch;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display Large */
-    font-family: Montserrat;
+
     font-size: 48px;
     font-style: normal;
     font-weight: 900;
@@ -710,7 +709,7 @@ main {
     align-self: stretch;
     color: var(--cyan-darker-legible-on-light-bg, #189696);
     /* Hero Subtitle */
-    font-family: Montserrat;
+
     font-size: 21px;
     font-style: normal;
     font-weight: 400;
@@ -739,7 +738,7 @@ main {
     flex: 1 0 0;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display - Smaller */
-    font-family: Montserrat;
+
     font-size: 36px;
     font-style: normal;
     font-weight: 800;
@@ -799,7 +798,7 @@ main {
     max-width: 40ch;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -817,7 +816,7 @@ main {
     max-width: 6ch;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -848,7 +847,7 @@ main {
     width: 100%;
     color: var(--White, #FCFDFE);
     /* Button Label */
-    font-family: Montserrat;
+
     font-size: 14px;
     font-style: normal;
     font-weight: 700;
@@ -886,7 +885,7 @@ main {
     align-self: stretch;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display Large */
-    font-family: Montserrat;
+
     font-size: 48px;
     font-style: normal;
     font-weight: 900;
@@ -900,7 +899,7 @@ main {
     align-self: stretch;
     color: var(--cyan-darker-legible-on-light-bg, #189696);
     /* Hero Subtitle */
-    font-family: Montserrat;
+
     font-size: 21px;
     font-style: normal;
     font-weight: 400;
@@ -912,7 +911,7 @@ main {
     align-self: stretch;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -961,7 +960,7 @@ main {
     max-width: 65ch;
     color: var(--Not-Quite-Black, #151D27);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -990,7 +989,7 @@ main {
     color: var(--Navy-Blue-CFASA, #0C2542);
     text-align: center;
     /* Heading 5 */
-    font-family: Montserrat;
+
     font-size: 15px;
     font-style: normal;
     font-weight: 600;
@@ -1018,7 +1017,7 @@ main {
 
 .list-item span {
     color: var(--Not-Quite-Black, #151D27);
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 700;
@@ -1063,7 +1062,7 @@ main {
     justify-content: center;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -1079,7 +1078,7 @@ main {
     justify-content: center;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 3 */
-    font-family: Montserrat;
+
     font-size: 18px;
     font-style: normal;
     font-weight: 700;
@@ -1118,7 +1117,7 @@ main {
     max-width: 753.639px;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -1132,7 +1131,7 @@ main {
     max-width: 592px;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1189,7 +1188,7 @@ main {
     flex: 1 0 0;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display - Smaller */
-    font-family: Montserrat;
+
     font-size: 36px;
     font-style: normal;
     font-weight: 800;
@@ -1231,7 +1230,7 @@ main {
 .uni-card-text h3 {
     color: var(--cyan-darker-legible-on-light-bg, #189696);
     /* Heading 3 */
-    font-family: Montserrat;
+
     font-size: 18px;
     font-style: normal;
     font-weight: 700;
@@ -1244,7 +1243,7 @@ main {
     align-self: stretch;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1285,7 +1284,7 @@ main {
     color: var(--Navy-Blue-CFASA, #0C2542);
 
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1302,7 +1301,7 @@ main {
 .uni-card-contact-text div p {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1312,7 +1311,7 @@ main {
 
 .uni-card-contact-text span {
     color: var(--Navy-Blue-CFASA, #0C2542);
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 700;
@@ -1338,7 +1337,7 @@ main {
     flex: 1 0 0;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Display - Smaller */
-    font-family: Montserrat;
+
     font-size: 36px;
     font-style: normal;
     font-weight: 800;
@@ -1367,7 +1366,7 @@ main {
 .translators-text h3 {
     color: var(--cyan-darker-legible-on-light-bg, #189696);
     /* Heading 3 */
-    font-family: Montserrat;
+
     font-size: 18px;
     font-style: normal;
     font-weight: 700;
@@ -1381,7 +1380,7 @@ main {
     max-width: 592px;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1443,7 +1442,7 @@ main {
     max-width: 592px;
     color: var(--Not-Quite-Black, #151D27);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1514,7 +1513,7 @@ main {
 
 .openings-title h2 {
     /* Display - Smaller */
-    font-family: Montserrat;
+
     font-size: 36px;
     font-style: normal;
     font-weight: 800;
@@ -1554,7 +1553,7 @@ main {
     width: 100%;
     color: #000;
     /* Heading 3 */
-    font-family: Montserrat;
+
     font-size: 18px;
     font-style: normal;
     font-weight: 700;
@@ -1591,7 +1590,7 @@ main {
 .careers-cta-intro h2 {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -1604,7 +1603,7 @@ main {
 .careers-cta-intro p {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1647,7 +1646,7 @@ main {
 .council-info-blocks-text {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1672,7 +1671,7 @@ main {
 .council-info-blocks-list ol li {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1717,7 +1716,7 @@ main {
     max-width: 753.639px;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Heading 2 */
-    font-family: Montserrat;
+
     font-size: 26px;
     font-style: normal;
     font-weight: 800;
@@ -1731,7 +1730,7 @@ main {
     max-width: 592px;
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1804,7 +1803,7 @@ main {
     color: #0D2845;
     align-self: stretch;
     /* Display-Sentence Case */
-    font-family: Montserrat;
+
     font-size: 48px;
     font-style: normal;
     font-weight: 900;
@@ -1819,7 +1818,7 @@ main {
 .fundraising-event-card-description {
     color: var(--Navy-Blue-CFASA, #0C2542);
     /* Paragraph */
-    font-family: Arial;
+
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -1831,7 +1830,7 @@ main {
 
 .fundraising-event-card-cta {
     color: var(--Navy-Blue-CFASA, #0C2542);
-    font-family: Montserrat;
+
     font-size: 24px;
     font-style: italic;
     font-weight: 800;
