@@ -723,7 +723,6 @@ main {
     flex: 1 0 0;
     align-self: stretch;
     border-radius: 24px;
-    background: url(<path-to-image>) lightgray -270.843px -420.228px / 139.292% 272.099% no-repeat;
 }
 
 .fundraiser-gallery {
@@ -862,7 +861,6 @@ main {
 .volunteer-intro {
     display: flex;
     height: 353px;
-
     padding: 0 32px 32px 32px;
     align-items: flex-end;
     gap: 32px;
@@ -1037,21 +1035,22 @@ main {
     max-width: 994px;
 }
 
-.volunteer-quote-image img {
-    max-width: 427.935px;
-    height: 427.935px;
-    aspect-ratio: 1/1;
-    border-radius: 427.935px;
-    background: url(<path-to-image>) lightgray 50% / cover no-repeat;
-    /* High Spread Drop Shadow */
-    box-shadow: 0 16px 27px 0 rgba(0, 0, 0, 0.09);
+.volunteer-quote {
+    display: flex;
+    max-width: 982px;
+    align-items: center;
+    gap: 32px;
 }
 
-.volunteer-quote svg {
-    max-width: 142.049px;
-    height: 158.873px;
-    aspect-ratio: 76/85;
+.volunteer-quote-image {
+    width: 364px;
+    height: 363px;
+    flex-shrink: 0;
+    aspect-ratio: 364/363;
+    border-radius: 200px;
+    background: url("../img/volunteer-working.png") 0 / cover no-repeat;
 }
+
 
 .quote-text {
     max-width: 473.216px;
@@ -1094,11 +1093,13 @@ main {
     padding: 32px;
     flex-direction: column;
     justify-content: center;
-
     align-self: stretch;
     border-radius: 20px;
     border: 1px solid var(--Cyan-CFASA, #62C6C6);
     background: #FFF;
+    margin: 0 auto;
+    box-sizing: border-box;
+    margin-inline: 0 !important;
 }
 
 .volunteer-cta-text-info, .council-cta-text-info {
