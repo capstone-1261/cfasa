@@ -120,8 +120,8 @@ get_header();
       Offered in home, our multidisciplinary team works with Autistic children and their families who need support in two or more areas to build on strengths and learning goals.
      </p>
     </div>
-    <a class="ps-pill" href="mailto:info@centreforautismab.ca?subject=Program%20enquiry%3A%20Specialized%20Services%20%28SS%29">
-     Ask About Program
+    <a class="ps-pill" href="<?php echo esc_url( home_url( '/programs-services/professional-services/specialized-services/' ) ); ?>">
+     View Service
     </a>
    </article>
    <article class="ps-program-row">
@@ -138,8 +138,8 @@ get_header();
       BDS agreements support children and youth who need help in one or two areas. An active FSCD agreement is required to access CFASA clinical services.
      </p>
     </div>
-    <a class="ps-pill" href="mailto:info@centreforautismab.ca?subject=Program%20enquiry%3A%20Behavioural%20%26%20Developmental%20Supports%20%28BDS%29">
-     Ask About Program
+    <a class="ps-pill" href="<?php echo esc_url( home_url( '/programs-services/professional-services/behavioural-developmental-supports/' ) ); ?>">
+     View Service
     </a>
    </article>
    <article class="ps-program-row">
@@ -156,8 +156,8 @@ get_header();
       Jordan’s Principle helps ensure First Nations children receive needed public services without delays or gaps in access.
      </p>
     </div>
-    <a class="ps-pill" href="mailto:info@centreforautismab.ca?subject=Program%20enquiry%3A%20Jordan%E2%80%99s%20Principle">
-     Ask About Program
+    <a class="ps-pill" href="https://www.sac-isc.gc.ca/eng/1568396042341/1568396159824" target="_blank" rel="noopener noreferrer">
+     View Jordan’s Principle ↗
     </a>
    </article>
   </div>
@@ -184,8 +184,8 @@ get_header();
       START stands for Supporting Trust, Autonomy, Relationships, Together. This online caregiver communication group supports language and connection through everyday play and routines, led by a Speech Language Pathologist.
      </p>
     </div>
-    <a class="ps-pill" href="mailto:info@centreforautismab.ca?subject=Program%20enquiry%3A%20START%20Program">
-     Ask About Program
+    <a class="ps-pill" href="<?php echo esc_url( home_url( '/programs-services/professional-services/start-program/' ) ); ?>">
+     View Program
     </a>
    </article>
   </div>

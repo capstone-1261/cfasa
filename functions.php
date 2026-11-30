@@ -78,6 +78,13 @@ function cfasa_programs_services_styles() {
     }
 }
 
+require_once get_stylesheet_directory() . '/includes/cfasa-programservices-loader.php';
+
+
+
+
+
+
 add_action('wp_enqueue_scripts', 'cfasa_programs_services_styles');
 
 

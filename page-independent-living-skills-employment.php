@@ -1,6 +1,4 @@
 <?php
-
-get_template_part( 'parts/hero-banner-minimal' );
 get_header();
 ?>
 
@@ -103,9 +101,7 @@ get_header();
       An innovative post-secondary program that helps Autistic young adults build independence skills for living and participating in the community.
      </p>
     </div>
-    <a class="ps-pill" href="mailto:info@centreforautismab.ca?subject=Program%20enquiry%3A%20Quest%20for%20Independence">
-     Ask About Program
-    </a>
+    <a class="ps-pill" href="<?php echo esc_url( home_url( '/programs-services/independent-living-skills-employment/quest-for-independence/' ) ); ?>">View Program <span aria-hidden="true">→</span></a>
    </article>
   </div>
   <div class="ps-section-heading">
@@ -128,9 +124,7 @@ get_header();
       Supported Independent Living (SIL) is designed for individuals motivated to build independence at home and in the community.
      </p>
     </div>
-    <a class="ps-pill" href="mailto:info@centreforautismab.ca?subject=Program%20enquiry%3A%20Supported%20Independent%20Living">
-     Ask About Program
-    </a>
+    <a class="ps-pill" href="<?php echo esc_url( home_url( '/programs-services/independent-living-skills-employment/supported-independent-living/' ) ); ?>">View Program <span aria-hidden="true">→</span></a>
    </article>
   </div>
   <div class="ps-section-heading">
@@ -156,9 +150,7 @@ get_header();
       EmploymentWorks supports people with disabilities who are ready to work and actively looking for jobs, from entering the workforce to maintaining employment.
      </p>
     </div>
-    <a class="ps-pill" href="mailto:info@centreforautismab.ca?subject=Program%20enquiry%3A%20EmploymentWorks">
-     Ask About Program
-    </a>
+    <a class="ps-pill" href="<?php echo esc_url( home_url( '/programs-services/independent-living-skills-employment/employmentworks/' ) ); ?>">View Program <span aria-hidden="true">→</span></a>
    </article>
    <article class="ps-program-row">
     <div class="ps-program-row-copy">
@@ -174,9 +166,7 @@ get_header();
       CFASA partners with Ready, Willing &amp; Able to connect resources for employees and employers.
      </p>
     </div>
-    <a class="ps-pill" href="mailto:info@centreforautismab.ca?subject=Program%20enquiry%3A%20Ready%2C%20Willing%20%26%20Able%20%28RWA%29">
-     Ask About Program
-    </a>
+    <a class="ps-pill" href="<?php echo esc_url( home_url( '/programs-services/independent-living-skills-employment/ready-willing-able/' ) ); ?>">View Program <span aria-hidden="true">→</span></a>
    </article>
   </div>
  </section>
