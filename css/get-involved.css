@@ -726,41 +726,44 @@ main {
 
 .fundraiser-gallery {
     display: flex;
-    padding: 64px 32px;
     flex-direction: column;
     justify-content: center;
     gap: 32px;
     align-self: stretch;
-    background: var(--White, #FCFDFE);
+
 }
 
-.fundraiser-gallery-title h2 {
+.fundraiser-gallery h2 {
     flex: 1 0 0;
-    color: var(--Navy-Blue-CFASA, #0C2542);
-    /* Display - Smaller */
-
+    border-bottom: 1px solid var(--Cyan-CFASA, #62C6C6);
     font-size: 36px;
     font-style: normal;
-    font-weight: 800;
-    line-height: 103%;
-    /* 37.08px */
     letter-spacing: 1.08px;
     display: flex;
     padding: 16px 0;
     gap: 10px;
     align-self: stretch;
-    border-bottom: 1px solid var(--Navy-Blue-CFASA, #0C2542);
+    border-bottom: 1px solid var(--Cyan-CFASA, #62C6C6);
     margin: 0;
 }
 
 .fundraising-cta-section {
-    padding: 0 32px 64px 32px;
     display: flex;
     flex-direction: column;
     gap: 32px;
     margin: 0 auto;
     box-sizing: border-box;
-    margin-inline: 0 !important;
+}
+
+.fundraising-cta-section h2 {
+    padding: 16px 0;
+    align-self: stretch;
+    border-bottom: 1px solid var(--Cyan-CFASA, #62C6C6);
+    font-size: 36px;
+    font-style: normal;
+    letter-spacing: 1.08px;
+    flex: 1 0 0;
+    margin: 0;
 }
 
 .fundraising-cta {
@@ -1803,7 +1806,6 @@ main {
     color: #0D2845;
     align-self: stretch;
     /* Display-Sentence Case */
-
     font-size: 48px;
     font-style: normal;
     font-weight: 900;
@@ -1817,8 +1819,6 @@ main {
 
 .fundraising-event-card-description {
     color: var(--Navy-Blue-CFASA, #0C2542);
-    /* Paragraph */
-
     font-size: 16px;
     font-style: normal;
     font-weight: 400;

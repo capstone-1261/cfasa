@@ -67,9 +67,9 @@
 
                         <div class="fundraising-event-card-content">
 
-                            <h2 class="fundraising-event-card-title">
+                            <h3 class="fundraising-event-card-title">
                                 <?php echo esc_html($title); ?>
-                            </h2>
+                            </h3>
 
                             <div class="fundraising-event-card-description">
                                 <?php echo wp_kses_post($description); ?>
