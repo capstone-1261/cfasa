@@ -2614,4 +2614,9 @@ Queries
         max-width: 100%;
         flex: none;
     }
+
+    .council-intro {
+        display: flex;
+        flex-direction: column;
+    }
 }
