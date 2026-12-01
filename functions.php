@@ -165,3 +165,14 @@ function theme_enqueue_scripts() {
   );
 }
 add_action( 'wp_enqueue_scripts', 'theme_enqueue_scripts' );
+
+
+
+// /etn is the default archive for the Eventin plugin. This turns off the built-in post type archive for etn, causing /etn/ to return a 404 
+add_filter( 'register_post_type_args', 'disable_etn_default_archive', 20, 2 );
+function disable_etn_default_archive( $args, $post_type ) {
+    if ( 'etn' === $post_type ) {
+        $args['has_archive'] = false;
+    }
+    return $args;
+}
