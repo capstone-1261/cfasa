@@ -181,3 +181,4 @@ function cfasa_register_fundraising_event() {
 }
 
 add_action('init', 'cfasa_register_fundraising_event');
+

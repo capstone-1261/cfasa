@@ -1328,6 +1328,7 @@ main {
     align-items: flex-start;
     gap: 16px;
     align-self: stretch;
+    padding-bottom: 0 !important;
 }
 
 .translators h2 {
@@ -1358,6 +1359,7 @@ main {
     align-items: flex-start;
     gap: 16px;
     align-self: stretch;
+    padding-bottom: 0 !important;
 }
 
 .translators-text {
@@ -1420,6 +1422,8 @@ main {
     align-items: flex-start;
     gap: 16px;
     align-self: stretch;
+    padding-bottom: 0 !important;
+    padding-top: 0 !important;
 }
 
 .volunteer-stories h2 {
@@ -1429,12 +1433,12 @@ main {
     gap: 10px;
     align-self: stretch;
     border-bottom: 1px solid var(--Navy-Blue-CFASA, #0C2542);
+    margin-bottom: 0 !important;
 }
 
 .volunteer-stories-container {
     display: flex;
-    height: 981.793px;
-    padding: 32px;
+    padding: 32px 32px 0 32px !important;
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
@@ -1445,12 +1449,11 @@ main {
     max-width: 592px;
     color: var(--Not-Quite-Black, #151D27);
     /* Paragraph */
-
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
     line-height: 26px;
-    /* 162.5% */
+    margin-bottom: 0;
 }
 
 .volunteer-ctories-cards {
@@ -1470,6 +1473,7 @@ main {
     align-items: flex-start;
     gap: 16px;
     align-self: stretch;
+    padding-top: 0 !important;
 }
 
 .application-form h2 {
@@ -1856,6 +1860,90 @@ main {
     height: auto;
 }
 
+/* Volunteer ACF styling */
+
+.volunteer-gallery {
+    display: grid;
+    width: 100%;
+    max-width: 1134px;
+    margin: 0 auto;
+    gap: 32px;
+    grid-template-columns: repeat(3, minmax(0, 359px));
+}
+
+.volunteer-card {
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    padding: 16px 4px 16px 16px;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: 16px;
+    border-radius: 24px;
+    background: #FFF;
+    box-shadow: 0 16px 27px 0 rgba(0, 0, 0, 0.09);
+    box-sizing: border-box;
+}
+
+.volunteer-card-content {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.volunteer-card-content h3 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 30px;
+    letter-spacing: 0.18px;
+    margin: 0;
+}
+
+.volunteer-card-content p {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    max-width: 30ch;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 16px;
+    margin: 0 0 24px 0;
+}
+
+.volunteer-card-content a {
+    display: flex;
+    height: 34px;
+    align-items: center;
+    border-bottom: 1px solid #189696;
+    color: var(--Navy-Blue-CFASA, #0C2542);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.42px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.volunteer-card-content a:hover {
+    color: var(--Cyan-CFASA, #62C6C6);
+}
+
+.volunteer-card-image {
+    width: 40%;
+    flex-shrink: 0;
+}
+
+.volunteer-card-image img {
+    display: block;
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+}
 
 
 /* 
@@ -2369,7 +2457,6 @@ Queries
         gap: 0.75rem;
     }
 
-
     /* Translators */
 
     .translators-container {
@@ -2380,7 +2467,6 @@ Queries
         width: 100%;
         max-width: 100%;
     }
-
 
     /* Volunteer Stories */
 
@@ -2531,6 +2617,7 @@ Queries
     .fundraising-event-card-image img {
         height: auto;
     }
+
 }
 
 /* TABLET WIDTH FIXES*/
@@ -2618,5 +2705,52 @@ Queries
     .council-intro {
         display: flex;
         flex-direction: column;
+    }
+}
+
+/* Grid Queries */
+
+@media (max-width: 1160px) {
+    .volunteer-gallery {
+        grid-template-columns: repeat(2, minmax(0, 359px));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 780px) {
+    .volunteer-gallery {
+        grid-template-columns: minmax(0, 359px);
+        gap: 24px;
+    }
+}
+
+@media (max-width: 400px) {
+    .volunteer-gallery {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .volunteer-card {
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .volunteer-card-content h3 {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .volunteer-card-content p {
+        font-size: 12px;
+        line-height: 15px;
+        margin-bottom: 16px;
+    }
+
+    .volunteer-card-image {
+        width: 38%;
+    }
+
+    .volunteer-card-image img {
+        height: 140px;
     }
 }
