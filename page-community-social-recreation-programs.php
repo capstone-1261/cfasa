@@ -530,15 +530,6 @@ get_header();
             </div>
         </div>
     </section>
-    <div class="ps-back ps-shell">
-        <a href="#ps-top">
-            Back to top
-            <span aria-hidden="true">
-                ↑
-            </span>
-        </a>
-    </div>
-
 
     <?php
 // The active theme's footer.php closes the <main> element.
