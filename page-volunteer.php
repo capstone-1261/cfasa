@@ -2,12 +2,6 @@
 <? get_template_part('parts/hero-banner-minimal'); ?>
 
 
-<?php
-$volunteer_stories = new WP_Query(array(
-    'post_type' => 'volunteer-stories',
-    'posts_per_page' => -1
-));
-?>
 
 <main>
 
@@ -191,15 +185,62 @@ $volunteer_stories = new WP_Query(array(
                     <p>We are so proud to have such a wonderful group of volunteers! These individuals generously give their time to help participants build skills in sport and recreation, ignite creativity through art, foster independence through cooking and socializing, bridge gaps by interpreting languages for families, and so much more.</p>
                     <p>Our volunteers selflessly devote their time, generously share their talents, and leverage their strengths to create an environment at CFASA where participation, learning, and personal growth thrive.</p>
                     <p>Thank you to all of our amazing volunteers!</p>
-                    <div class="volunteer-stories-cards">
-                        <?php while ($volunteer_stories->have_posts()) : $volunteer_stories->the_post(); ?>
-        
-                        <?php get_template_part('template-parts/volunteer-story'); ?>
-        
-                        <?php endwhile; ?>
-        
+                        <?php
+                        $args = array(
+                            'post_type' => 'volunteer',
+                            'posts_per_page' => -1,
+                            'post_status' => 'publish'
+                        );
+
+                        $volunteers = new WP_Query($args);
+                        ?>
+
+                        <?php if ($volunteers->have_posts()) : ?>
+                            <div class="volunteer-gallery">
+
+                                <?php while ($volunteers->have_posts()) : $volunteers->the_post(); ?>
+
+                                    <?php
+                                    $image = get_field('image');
+                                    $short_description = get_field('short-description');
+                                    ?>
+
+                                    <div class="volunteer-card">
+
+                                        <div class="volunteer-card-image">
+                                            <?php if ($image) : ?>
+                                                <img
+                                                    src="<?php echo esc_url(is_array($image) ? $image['url'] : $image); ?>"
+                                                    alt="<?php echo esc_attr(is_array($image) && !empty($image['alt']) ? $image['alt'] : get_the_title()); ?>"
+                                                >
+                                            <?php endif; ?>
+                                        </div>
+
+                                        <div class="volunteer-card-content">
+
+                                            <?php $name = get_field('name'); ?>
+
+                                            <h3>Meet <?php echo esc_html($name); ?>!</h3>
+
+                                            <?php if ($short_description) : ?>
+                                                <p><?php echo esc_html($short_description); ?></p>
+                                            <?php endif; ?>
+
+                                            <a href="<?php the_permalink(); ?>" class="volunteer-card-link">
+                                                Full Story >>
+                                            </a>
+
+                                        </div>
+
+                                    </div>
+
+                                <?php endwhile; ?>
+
+                            </div>
+                        <?php endif; ?>
+
                         <?php wp_reset_postdata(); ?>
-                    </div>
+                  
                 </div>
             </section>
             <section class="application-form">
