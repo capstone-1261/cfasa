@@ -8,7 +8,7 @@ $start_date   = get_post_meta( $event_id, 'etn_start_date', true );
 $end_date     = get_post_meta( $event_id, 'etn_end_date', true );
 $event_status = get_post_meta( $event_id, 'etn_event_status', true );
 // $tickets      = get_post_meta( $event_id, 'etn_ticket_variations', true );
-$event_tags   = get_the_terms( $event_id, 'etn_tags' );
+$event_tags   = [get_the_terms( $event_id, 'etn_tags' )];
 
 
 // 1. Status fallback based on end date
@@ -35,6 +35,7 @@ if ( empty( $event_status ) && ! empty( $end_date ) ) {
 // }
 ?>
 
+
 <article id="event-<?php echo esc_attr( $event_id ); ?>" <?php post_class( 'event-card' ); ?>>
     <div class="event-card__media">
         <a href="<?php the_permalink(); ?>">
@@ -59,20 +60,19 @@ if ( empty( $event_status ) && ! empty( $end_date ) ) {
             </time>
         <?php endif; ?>
 
-        <p class="event-card__title">
-            <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
+
+        <a class="event-card__title-link" href="<?php the_permalink(); ?>">
+          
+          <?php echo wp_trim_words( get_the_title(), 10, '...' ); ?>
+        </a>
+
+        <p class="event-card__excerpt">
+            <?php echo wp_trim_words( get_the_excerpt(), 15, '...' ); ?>
         </p>
 
-        <?php if ( ! empty( $event_tags ) && ! is_wp_error( $event_tags ) ) : ?>
-            <div class="event-card__tags">
-                <?php foreach ( $event_tags as $tag ) : ?>
-                    <span class="event-card__tag"><?php echo esc_html( $tag->name ); ?></span>
-                <?php endforeach; ?>
-            </div>
-        <?php endif; ?>
-
         <div class="event-card__footer">
-            <a href="<?php the_permalink(); ?>" class="event-card__btn">View Details</a>
+            <a class="primary-btn" href="<?php the_permalink(); ?>" class="event-card__btn">View Details</a>
+            <span class="event_category event_tag"></span>
         </div>
     </div>
 </article>
