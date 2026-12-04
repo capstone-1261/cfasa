@@ -102,7 +102,7 @@ function cfasa_get_involved_styles() {
         'donate',
         'careers',
         'council'
-    ) ) ) {
+    ) ) || is_singular('volunteer') ) {
 
         wp_enqueue_style(
             'cfasa-get-involved',
@@ -220,3 +220,15 @@ function cfasa_register_fundraising_event() {
 }
 
 add_action('init', 'cfasa_register_fundraising_event');
+
+
+
+/* CFASA About Us */
+$about_core = get_stylesheet_directory() . '/includes/cfasa-about-core.php';
+
+if (file_exists($about_core)) {
+    require_once $about_core;
+}
+
+
+

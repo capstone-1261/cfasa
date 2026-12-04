@@ -1,8 +1,5 @@
 <?php
-/**
- * WordPress automatically uses single-program.php for the existing `program` CPT.
- * ONE editable template for every internal social program. The 9 section pages remain hardcoded.
- */
+
 get_header();
 if (have_posts()) : while (have_posts()) : the_post();
   $pid = get_the_ID();

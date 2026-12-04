@@ -50,6 +50,32 @@
             "preview_size": "medium"
         },
         {
+            "key": "field_6b11e4dcb7d93",
+            "label": "single-page-image",
+            "name": "single-page-image",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "Please add a larger image for the single page view",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "array",
+            "library": "all",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "allow_in_bindings": 0,
+            "preview_size": "medium"
+        },
+        {
             "key": "field_6af72f81af523",
             "label": "short-description",
             "name": "short-description",
@@ -75,7 +101,7 @@
             "label": "story",
             "name": "story",
             "aria-label": "",
-            "type": "textarea",
+            "type": "wysiwyg",
             "instructions": "",
             "required": 0,
             "conditional_logic": 0,
@@ -84,12 +110,12 @@
                 "class": "",
                 "id": ""
             },
-            "default_value": "Add the full story here for the singular story page.",
-            "maxlength": "",
+            "default_value": "",
             "allow_in_bindings": 0,
-            "rows": "",
-            "placeholder": "",
-            "new_lines": ""
+            "tabs": "all",
+            "toolbar": "full",
+            "media_upload": 1,
+            "delay": 0
         }
     ],
     "location": [
@@ -113,5 +139,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1794584535
+    "modified": 1796335112
 }
