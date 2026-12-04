@@ -33,6 +33,32 @@ section {
     padding: var(--wp--preset--spacing--x-large) 0;
 }
 
+.section-heading {
+  scroll-margin-top: 120px;
+  margin: 53px 0 22px;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-family: Montserrat, Arial, sans-serif;
+  color: var(--ps-navy);
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.section-heading::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, var(--ps-teal), var(--ps-gold));
+  opacity: .55;
+}
+
+.section-heading span {
+  flex: none;
+}
+
 /* Ensure the template parts inner containers line up with the main content */
 .promo-banner div.wp-block-group, .hero-banner div.wp-block-group {
   width: min(calc(100% - 2rem), 1400px);
@@ -42,6 +68,23 @@ section {
 [data-filter-item][hidden],
 [data-filter-empty][hidden] {
     display: none !important;
+}
+
+/* Responsive font sizes */
+h1{
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 46px;
+  letter-spacing: 0.04em;
+}
+
+
+h2 {
+  font-size: clamp(24px, 2.25vw, 32px);
+  font-weight: 800;
+  margin-bottom: 14px;
 }
 
 h5 {
@@ -57,9 +100,13 @@ h5 {
     font-style: normal;
     font-weight: 700;
     font-size: 13px;
-    line-height: 18%;
+    line-height: 18px;
     letter-spacing: 1.4px;
     text-transform: uppercase;
+}
+
+.eyebrow {
+  color: var(--wp--preset--color--cyan-cfasa-dark);
 }
 
 .small-condensed{
@@ -143,8 +190,30 @@ h5 {
     font-size: 0.75rem;
     font-weight: 600;
     border-radius: 999px;
-    background: #0f172a;
+    background: var(  --wp--preset--color--cyan-cfasa-dark, #0c2542);
     color: #ffffff;
+
+    .status-upcoming {
+        background: var(--wp--preset--color--cyan-cfasa-dark, #0c2542);
+    }
+
+    .status-ongoing {
+        background: var(--wp--preset--color--yellow-cfasa, #F9D923);
+        color: var(--wp--preset--color--navy-blue-cfasa, #0c2542);
+    }
+
+    .status-past {
+        background: var(--wp--preset--color--faded-navy-blue-cfasa, #0c2542);
+    }
+
+    .status-cancelled {
+        background: var(--wp--preset--color--red-cfasa, #FF0000);
+    }
+
+    .status-postponed {
+        background: var(--wp--preset--color--yellow-cfasa, #F9D923);
+        color: var(--wp--preset--color--navy-blue-cfasa, #0c2542);
+    }
 }
 
 .event-card__body {
@@ -155,15 +224,13 @@ h5 {
 }
 
 .event-card__date {
-    font-size: 0.85rem;
-    color: #64748b;
     margin-bottom: 0.35rem;
 }
 
 .event-card__title {
     margin: 0 0 0.75rem;
-    font-size: 1.2rem;
 }
+
 
 .event-card__tags {
     display: flex;
@@ -187,6 +254,34 @@ h5 {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+
+/* Single Event Page Template Custom Styles : Eventin Custom Template */
+
+.etn-faq-style-2 {
+  background-color: unset;
+
+  .etn-faq-item {
+    border: 1px solid var(--wp--preset--color--white);
+    border-radius: 12px;
+    background-color: var(--wp--preset--color--white);
+    margin-bottom: var(--wp--preset--spacing--small);
+  }
+
+  .etn-faq-icon {
+    background-color: var(--wp--preset--color--navy-blue-cfasa);
+  }
+  .etn-faq-icon:hover {
+    background-color: var(--wp--preset--color--cyan-cfasa);
+  }
+}
+
+.etn-organizer-style-1 {
+  box-shadow: unset !important;
+}
+
+.etn-template-single-wrapper .etn-template-content .etn-event-organizers.etn-organizer-style-1 {
+  background-color: unset !important;
 }
 
 
