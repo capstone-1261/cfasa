@@ -94,7 +94,3 @@ function cfasa_social_detail_styles() {
 }
 add_action('wp_enqueue_scripts', 'cfasa_social_detail_styles', 25);
 
-// The importer appears only while the optional PHP/JSON files remain on disk.
-if (is_admin() && file_exists(__DIR__ . '/cfasa-social-importer.php')) {
-    require_once __DIR__ . '/cfasa-social-importer.php';
-}

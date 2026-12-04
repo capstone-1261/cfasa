@@ -1,0 +1,482 @@
+/* CFASA About Us — 7 pages + story/person details.
+   Scoped to #cfasa-about. Does not affect Programs & Services or other team pages. */
+#cfasa-about {
+  --cau-navy:#0c2542; --cau-teal:#189696; --cau-cyan:#62c6c6;
+  --cau-yellow:#ffd02d; --cau-paper:#fcfdfe; --cau-ink:#151d27;
+  --cau-muted:#4d6372; --cau-line:#dce7e8;
+  width:100%; max-width:none; margin:0; padding:0; display:block;
+  background:var(--cau-paper); color:var(--cau-ink);
+  font:400 16px/1.7 Arial,Helvetica,sans-serif; isolation:isolate;
+}
+#cfasa-about *,#cfasa-about *::before,#cfasa-about *::after {box-sizing:border-box;}
+#cfasa-about :is(h1,h2,h3,h4,p,ol,ul,blockquote,figure){margin:0;}
+#cfasa-about :is(h1,h2,h3,h4){font-family:Montserrat,'Arial Black',Arial,sans-serif;color:var(--cau-navy);line-height:1.18;}
+#cfasa-about a{text-decoration:none;}
+#cfasa-about a:focus-visible{outline:3px solid var(--cau-yellow);outline-offset:3px;}
+#cfasa-about img{max-width:100%;}
+#cfasa-about .cau-shell{width:min(1230px,calc(100% - 64px));margin-inline:auto;}
+#cfasa-about .cau-space{padding-block:48px 65px;}
+#cfasa-about .cau-space-sm{margin-top:65px;}
+#cfasa-about .cau-visually-hidden{position:absolute;clip:rect(1px,1px,1px,1px);height:1px;width:1px;overflow:hidden;white-space:nowrap;}
+#cfasa-about .cau-muted{color:var(--cau-muted);}
+#cfasa-about .cau-prose{font-size:15px;line-height:1.77;}
+#cfasa-about .cau-prose p+p{margin-top:17px;}
+#cfasa-about .cau-prose h2{font-size:29px;margin-bottom:16px;}
+#cfasa-about .cau-prose h3{font-size:17px;margin:22px 0 11px;}
+#cfasa-about .cau-prose ul{padding-left:21px;margin:14px 0;}
+#cfasa-about .cau-prose li{margin-bottom:13px;}
+#cfasa-about .cau-section-heading{font-size:26px;font-weight:900;text-transform:uppercase;letter-spacing:.02em;padding-bottom:17px;border-bottom:1px solid #b5d8d8;margin-bottom:30px;}
+#cfasa-about .cau-top{padding:15px 0 28px;text-align:right;}
+#cfasa-about .cau-top a{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cau-navy);}
+#cfasa-about .cau-return-link{display:inline-block;font-size:13px;font-weight:800;color:var(--cau-teal);margin-bottom:27px;text-decoration:underline;}
+
+/* Shared dark masthead, breadcrumb and section navigation */
+#cfasa-about .cau-header{background:var(--cau-navy);color:#fff;}
+#cfasa-about .cau-header-inner{padding:22px 0 0;}
+#cfasa-about .cau-headline-row{display:flex;gap:20px;align-items:center;justify-content:space-between;}
+#cfasa-about .cau-headline-row h2{font-size:28px;color:white;font-weight:800;}
+#cfasa-about .cau-back-home{color:#d7f1f1;font-size:12px;font-weight:700;white-space:nowrap;}
+#cfasa-about .cau-crumbs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#e1eef0;font-size:12px;margin-top:9px;}
+#cfasa-about .cau-crumbs a{color:#e1eef0;text-decoration:underline;text-underline-offset:3px;}
+#cfasa-about .cau-crumbs span[aria-current]{font-weight:700;color:white;}
+#cfasa-about .cau-jump-label{margin-top:21px;color:var(--cau-yellow);font-size:10px;letter-spacing:.16em;font-weight:800;text-transform:uppercase;}
+#cfasa-about .cau-nav{margin-top:5px;border-top:1px solid rgba(255,255,255,.35);display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;white-space:nowrap;}
+#cfasa-about .cau-nav a{display:inline-block;padding:12px 16px 15px;font-size:12px;color:#e7f4f6;font-weight:650;border-bottom:3px solid transparent;}
+#cfasa-about .cau-nav a:hover{background:rgba(98,198,198,.13);}
+#cfasa-about .cau-nav a.is-active{color:#fff;border-bottom-color:var(--cau-yellow);}
+#cfasa-about .cau-hero{min-height:315px;background-image:linear-gradient(90deg,rgba(9,32,55,.92),rgba(12,37,66,.55) 65%,rgba(12,37,66,.50)),var(--cau-hero-image);background-position:center;background-size:cover;background-color:var(--cau-navy);display:flex;align-items:end;}
+#cfasa-about .cau-hero-inner{padding:68px 0 35px;}
+#cfasa-about .cau-hero h1{font-size:clamp(32px,4vw,49px);font-weight:900;text-transform:uppercase;color:#fff;letter-spacing:.014em;max-width:990px;}
+#cfasa-about .cau-hero p{font-size:17px;line-height:1.48;color:#eaf2f5;max-width:760px;margin-top:8px;}
+
+/* About Us landing: feature background + purpose, mission, vision pills */
+#cfasa-about .cau-landing-hero{background:#cda738;background-image:linear-gradient(100deg,rgba(16,49,62,.26),rgba(250,198,18,.48)),var(--cau-landing-image);background-size:cover;background-position:center;}
+#cfasa-about .cau-landing-grid{display:grid;grid-template-columns:minmax(0,.83fr) minmax(0,1fr);gap:64px;align-items:center;min-height:570px;padding:27px 0;}
+#cfasa-about .cau-intro-panel{max-width:430px;background:rgba(12,37,66,.94);border-radius:24px 24px 0 0;color:white;padding:27px 35px 34px;align-self:stretch;}
+#cfasa-about .cau-intro-logo{width:175px;max-height:200px;object-fit:contain;object-position:left center;margin:0 0 15px;}
+#cfasa-about .cau-intro-panel p{font-size:15px;line-height:1.69;color:#f0f5f4;}
+#cfasa-about .cau-intro-panel p+p{margin-top:19px;}
+#cfasa-about .cau-pill-stack{display:grid;gap:22px;margin-left:auto;width:100%;max-width:590px;}
+#cfasa-about .cau-statement{border-radius:95px 0 0 95px;background:var(--cau-navy);color:white;padding:23px 27px 27px 56px;position:relative;overflow:hidden;box-shadow:0 5px 14px rgba(0,0,0,.07);}
+#cfasa-about .cau-statement::after{content:'';height:5px;width:33%;position:absolute;top:0;right:0;background:linear-gradient(to right,#e1181e,var(--cau-cyan));}
+#cfasa-about .cau-statement h2{font-weight:900;font-size:24px;color:white;text-transform:uppercase;margin-bottom:9px;}
+#cfasa-about .cau-statement p{color:#e8f5f4;font-size:14px;line-height:1.5;}
+#cfasa-about .cau-value-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+#cfasa-about .cau-value-card{background:white;border-radius:16px;min-height:270px;padding:22px 24px;border:1px solid #eff2f4;}
+#cfasa-about .cau-tag{border-radius:17px;padding:14px 17px;font-size:16px;font-weight:800;min-height:62px;display:flex;align-items:center;margin-bottom:20px;max-width:300px;}
+#cfasa-about .cau-tag-0{background:#ffe6a7;}
+#cfasa-about .cau-tag-1{background:#bdeeea;}
+#cfasa-about .cau-tag-2{background:#ffd1d3;}
+#cfasa-about .cau-value-card p{font-size:14px;line-height:1.75;}
+#cfasa-about .cau-value-card .cau-italic{font-style:italic;margin-bottom:11px;font-size:13px;}
+
+/* Accreditation */
+#cfasa-about .cau-accreditation-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(300px,.85fr);gap:60px;align-items:center;}
+#cfasa-about .cau-accreditation-grid h3{font-size:16px;line-height:1.5;margin-top:25px;}
+#cfasa-about .cau-carf-figure{border-radius:44% 44% 43% 43%;background:linear-gradient(120deg,rgba(12,37,66,.95),rgba(12,37,66,.80)),url('../img/cfasa.jpg') center / cover;min-height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;}
+#cfasa-about .cau-carf-figure img{width:min(250px,80%);max-height:270px;object-fit:contain;}
+#cfasa-about .cau-carf-figure p{color:#f7f9f9;margin-top:13px;font-size:13px;text-align:center;}
+
+/* Commitments */
+#cfasa-about .cau-commitments .cau-section-heading{margin-bottom:24px;}
+#cfasa-about .cau-split{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,.75fr);gap:30px;align-items:center;}
+#cfasa-about .cau-split-reverse{grid-template-columns:minmax(300px,.85fr) minmax(0,1.2fr);}
+#cfasa-about .cau-rounded-photo{width:100%;height:225px;object-fit:cover;border-radius:20px;}
+#cfasa-about .cau-two-prose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:45px;margin-top:30px;}
+#cfasa-about .cau-two-prose h3{border-bottom:2px solid #e4d79f;padding-bottom:8px;font-size:15px;}
+#cfasa-about .cau-commit-quote{background:var(--cau-navy);border-radius:85px;padding:28px 40px;margin:29px 0;display:flex;align-items:center;gap:27px;color:white;}
+#cfasa-about .cau-commit-quote p{font-size:19px;font-style:italic;font-weight:800;font-family:Montserrat,Arial,sans-serif;line-height:1.4;}
+#cfasa-about .cau-quote-icon{display:grid;place-items:center;background:var(--cau-cyan);border-radius:50%;color:var(--cau-navy);width:78px;height:78px;flex:none;font-size:38px;}
+#cfasa-about .cau-commit-quote-light{background:#b8eeea;color:var(--cau-navy);}
+#cfasa-about .cau-commit-quote-light .cau-quote-icon{background:var(--cau-navy);color:var(--cau-yellow);}
+
+/* People profiles */
+#cfasa-about .cau-people-intro{max-width:850px;margin-bottom:39px;}
+#cfasa-about .cau-people-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+#cfasa-about .cau-person-card{display:flex;flex-direction:column;min-height:370px;overflow:hidden;background:white;border:1px solid #e1e9ec;box-shadow:0 10px 21px rgba(12,37,66,.07);border-radius:19px;padding:22px 21px 0;}
+#cfasa-about .cau-person-photo{width:89px;height:89px;border-radius:50%;overflow:hidden;position:relative;z-index:0;margin-bottom:10px;background:#ffd950;}
+#cfasa-about .cau-person-photo img{width:100%;height:100%;object-fit:cover;}
+#cfasa-about .cau-person-photo.is-decorative::before{content:'';position:absolute;left:-12px;top:-17px;border:13px solid #62c6c6;width:64px;height:64px;border-radius:50%;}
+#cfasa-about .cau-person-photo.is-decorative span{position:absolute;font-size:19px;color:#ffd02d;left:18px;top:5px;}
+#cfasa-about .cau-person-card h2{font-size:24px;font-weight:900;letter-spacing:.005em;max-width:270px;margin-bottom:6px;}
+#cfasa-about .cau-person-education{font-size:12px;color:#5a6a7b;min-height:19px;}
+#cfasa-about .cau-person-role{font-size:12px;color:var(--cau-teal);font-weight:700;border-bottom:2px solid var(--cau-yellow);padding:11px 0 8px;margin-bottom:11px;min-height:51px;line-height:1.45;}
+#cfasa-about .cau-person-bio{font-size:13px;line-height:1.57;margin-bottom:14px;flex:1;}
+#cfasa-about .cau-person-more{display:block;background:var(--cau-navy);color:white;text-align:left;padding:12px 14px;margin:0 -21px;font-size:12px;font-weight:700;}
+#cfasa-about .cau-person-more::before{content:'●';display:inline-block;color:var(--cau-yellow);margin-right:8px;}
+#cfasa-about .cau-person-more.is-static{opacity:.74;}
+#cfasa-about .cau-profile-single{display:grid;grid-template-columns:1.6fr 1fr;gap:45px;}
+#cfasa-about .cau-profile-single img{width:100%;max-height:520px;object-fit:cover;border-radius:20px;}
+
+/* Supporter/partner logo galleries */
+#cfasa-about .cau-support-section{padding-left:21px;border-left:7px solid var(--cau-cyan);margin-bottom:45px;}
+#cfasa-about .cau-support-section-yellow{border-left-color:var(--cau-yellow);}
+#cfasa-about .cau-support-section h2{font-size:20px;margin-bottom:22px;}
+#cfasa-about .cau-logo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;margin:10px 0 18px;}
+#cfasa-about .cau-logo-tile{min-height:115px;border-radius:18px;background:#f2f4f7;border:1px solid #e8edf0;display:flex;align-items:center;justify-content:center;padding:22px;}
+#cfasa-about .cau-logo-tile img{max-width:100%;max-height:75px;object-fit:contain;}
+#cfasa-about .cau-empty{color:var(--cau-muted);background:#edf3f5;border-radius:16px;padding:23px;font-size:14px;}
+#cfasa-about .cau-logo-empty{grid-column:1/-1;}
+#cfasa-about .cau-funder-note{font-size:13px;font-style:italic;margin:26px 0;}
+#cfasa-about .cau-funder-note p+p{margin-top:6px;}
+#cfasa-about .cau-sponsor-badges{display:flex;gap:15px;flex-wrap:wrap;}
+#cfasa-about .cau-sponsor-badges>div{display:flex;justify-content:center;align-items:center;min-width:155px;min-height:72px;border-radius:14px;background:#f0f3f6;padding:17px;font-weight:700;font-size:12px;}
+#cfasa-about .cau-sponsor-badges img{max-width:145px;max-height:59px;object-fit:contain;}
+#cfasa-about .cau-dark-cta{background:var(--cau-navy);text-align:center;color:white;padding:43px 0 53px;}
+#cfasa-about .cau-dark-cta h2{color:white;font-size:23px;margin-bottom:9px;}
+#cfasa-about .cau-dark-cta p{color:#e8eff4;margin-bottom:15px;font-size:14px;}
+#cfasa-about .cau-dark-cta a{display:inline-block;color:white;border:1.5px solid white;border-radius:50px;padding:10px 22px;font-size:13px;font-weight:700;}
+
+/* Our Stories */
+#cfasa-about .cau-feature-story{display:grid;grid-template-columns:250px minmax(0,1fr);align-items:center;gap:32px;margin:0 auto 56px;max-width:970px;}
+#cfasa-about .cau-feature-story>img{width:250px;height:250px;border-radius:50%;object-fit:cover;box-shadow:0 10px 19px rgba(12,37,66,.13);}
+#cfasa-about .cau-feature-story blockquote p{font:800 21px/1.38 Montserrat,Arial,sans-serif;color:var(--cau-navy);}
+#cfasa-about .cau-feature-story blockquote footer{color:var(--cau-teal);font-weight:800;font-size:14px;margin-top:16px;}
+#cfasa-about .cau-feature-story blockquote footer span{display:block;font-weight:600;}
+#cfasa-about .cau-story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px;}
+#cfasa-about .cau-story-card{min-height:340px;display:flex;flex-direction:column;background:white;border:1px solid #e4e9ee;border-radius:16px;overflow:hidden;box-shadow:0 10px 19px rgba(12,37,66,.065);}
+#cfasa-about .cau-story-card>img{width:100%;height:155px;object-fit:cover;}
+#cfasa-about .cau-story-card-main{padding:20px 20px 22px;flex:1;}
+#cfasa-about .cau-story-card h3{font-size:20px;margin-bottom:10px;}
+#cfasa-about .cau-story-card p{font-size:13px;line-height:1.65;}
+#cfasa-about .cau-story-card>a,#cfasa-about .cau-story-card-foot{display:block;color:white;background:var(--cau-navy);font-size:12px;font-weight:600;padding:12px 20px;}
+#cfasa-about .cau-story-card-foot{opacity:.78;}
+#cfasa-about .cau-volunteer-cta{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:23px 29px;background:var(--cau-navy);color:white;border:1px solid var(--cau-yellow);border-radius:16px;margin-top:34px;}
+#cfasa-about .cau-volunteer-cta>div{display:flex;align-items:center;gap:17px;}
+#cfasa-about .cau-volunteer-cta strong{font-size:34px;line-height:1;color:var(--cau-yellow);}
+#cfasa-about .cau-volunteer-cta h2{font-size:21px;color:white;text-transform:uppercase;}
+#cfasa-about .cau-volunteer-cta p{font-size:14px;color:#d6e8ea;}
+#cfasa-about .cau-volunteer-cta a{font-size:12px;font-weight:800;background:white;color:var(--cau-navy);padding:10px 18px;border-radius:50px;white-space:nowrap;}
+#cfasa-about .cau-story-detail-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);gap:58px;align-items:start;}
+#cfasa-about .cau-story-article h2{font-size:32px;margin-bottom:21px;}
+#cfasa-about .cau-story-photos{display:grid;gap:24px;}
+#cfasa-about .cau-story-photos figure{border-radius:14px;overflow:hidden;background:#f1f5f7;}
+#cfasa-about .cau-story-photos img{display:block;width:100%;max-height:310px;object-fit:cover;}
+#cfasa-about .cau-story-photos figcaption{padding:13px 17px;background:var(--cau-navy);color:#fff;font-size:12px;line-height:1.5;}
+
+/* Reports: only real downloadable PDFs become View links */
+#cfasa-about .cau-report-section{border-left:7px solid var(--cau-yellow);padding-left:19px;margin-bottom:54px;}
+#cfasa-about .cau-report-teal{border-left-color:#b6ebe8;}
+#cfasa-about .cau-report-section>.cau-section-heading{margin-bottom:19px;}
+#cfasa-about .cau-report-section>p{font-size:14px;max-width:770px;margin-top:12px;}
+#cfasa-about .cau-small-italic{font-style:italic;}
+#cfasa-about .cau-plan-list{display:grid;gap:13px;max-width:410px;margin-top:25px;}
+#cfasa-about .cau-plan-row{display:flex;align-items:center;gap:10px;background:#fff6e4;padding:14px;border-radius:17px;min-height:67px;}
+#cfasa-about .cau-doc-icon{font-size:23px;color:#37657d;}
+#cfasa-about .cau-plan-row>div{flex:1;display:grid;line-height:1.35;}
+#cfasa-about .cau-plan-row strong{font-size:11px;}
+#cfasa-about .cau-plan-row>div span{font-size:13px;font-weight:800;}
+#cfasa-about .cau-plan-row a{color:var(--cau-navy);font-size:12px;font-weight:800;border-radius:40px;background:#ffe09b;padding:8px 11px;}
+#cfasa-about .cau-pdf-pending{font-size:11px;color:#55656f;opacity:.9;white-space:nowrap;}
+#cfasa-about .cau-report-grid{margin-top:27px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px;}
+#cfasa-about .cau-report-card{padding:21px;border-radius:17px;background:#e7f7f3;}
+#cfasa-about .cau-report-card h3{font-size:16px;border-bottom:1px solid #b0dedd;padding-bottom:12px;margin-bottom:12px;}
+#cfasa-about .cau-document{display:flex;gap:9px;align-items:center;padding:8px 0;}
+#cfasa-about .cau-document>span:first-child{color:#326780;}
+#cfasa-about .cau-document strong{font-size:12px;line-height:1.38;flex:1;}
+#cfasa-about .cau-document a{font-size:11px;font-weight:800;border-radius:30px;padding:6px 11px;background:#b9eeeb;color:var(--cau-navy);}
+
+@media(max-width:1000px){
+ #cfasa-about .cau-landing-grid{gap:24px;}
+ #cfasa-about .cau-value-grid,#cfasa-about .cau-people-grid,#cfasa-about .cau-story-grid,#cfasa-about .cau-report-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+ #cfasa-about .cau-accreditation-grid{gap:30px;}
+}
+@media(max-width:780px){
+ #cfasa-about .cau-landing-grid{grid-template-columns:1fr;gap:23px;padding:25px 0;}
+ #cfasa-about .cau-intro-panel{max-width:none;border-radius:22px;padding:26px;}
+ #cfasa-about .cau-pill-stack{max-width:none;gap:12px;}
+ #cfasa-about .cau-statement{border-radius:30px;padding:22px 26px;}
+ #cfasa-about .cau-split,#cfasa-about .cau-split-reverse,#cfasa-about .cau-two-prose,#cfasa-about .cau-accreditation-grid,#cfasa-about .cau-story-detail-grid,#cfasa-about .cau-profile-single{grid-template-columns:1fr;}
+ #cfasa-about .cau-carf-figure{min-height:310px;max-width:500px;margin:auto;width:100%;}
+ #cfasa-about .cau-commit-quote{border-radius:25px;}
+ #cfasa-about .cau-logo-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+ #cfasa-about .cau-feature-story{grid-template-columns:150px 1fr;gap:20px;}
+ #cfasa-about .cau-feature-story>img{width:150px;height:150px;}
+ #cfasa-about .cau-feature-story blockquote p{font-size:17px;}
+}
+@media(max-width:550px){
+ #cfasa-about .cau-shell{width:calc(100% - 32px);}
+ #cfasa-about .cau-space{padding-block:32px 43px;}
+ #cfasa-about .cau-header-inner{padding-top:17px;}
+ #cfasa-about .cau-headline-row{align-items:flex-start;gap:8px;}
+ #cfasa-about .cau-headline-row h2{font-size:22px;}
+ #cfasa-about .cau-back-home{font-size:10px;margin-top:5px;}
+ #cfasa-about .cau-nav a{font-size:11px;padding:10px 13px 13px;}
+ #cfasa-about .cau-hero{min-height:248px;}
+ #cfasa-about .cau-hero-inner{padding:46px 0 26px;}
+ #cfasa-about .cau-hero h1{font-size:32px;}
+ #cfasa-about .cau-hero p{font-size:14px;}
+ #cfasa-about .cau-value-grid,#cfasa-about .cau-people-grid,#cfasa-about .cau-story-grid,#cfasa-about .cau-report-grid,#cfasa-about .cau-logo-grid{grid-template-columns:1fr;}
+ #cfasa-about .cau-value-card{min-height:unset;}
+ #cfasa-about .cau-people-grid{gap:14px;}
+ #cfasa-about .cau-commit-quote{padding:20px;gap:14px;}
+ #cfasa-about .cau-quote-icon{width:48px;height:48px;font-size:25px;}
+ #cfasa-about .cau-commit-quote p{font-size:15px;}
+ #cfasa-about .cau-feature-story{grid-template-columns:1fr;text-align:center;}
+ #cfasa-about .cau-feature-story>img{margin:auto;width:175px;height:175px;}
+ #cfasa-about .cau-volunteer-cta{flex-direction:column;align-items:flex-start;}
+ #cfasa-about .cau-story-article h2{font-size:27px;}
+}
+@media(prefers-reduced-motion:reduce){#cfasa-about *,#cfasa-about *::before,#cfasa-about *::after{transition:none!important;scroll-behavior:auto!important;}}
+
+/* === About Us 2026 upgrade: editable archive documents, images and stories === */
+#cfasa-about .cau-report-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;}
+#cfasa-about .cau-report-card{min-width:0;word-break:normal;overflow-wrap:anywhere;}
+#cfasa-about .cau-report-card h3{font-size:21px;margin-bottom:14px;}
+#cfasa-about .cau-report-card .cau-document{display:flex;align-items:center;gap:10px;min-width:0;margin-bottom:12px;}
+#cfasa-about .cau-document strong{flex:1;min-width:0;font-size:12px;line-height:1.5;}
+#cfasa-about .cau-document a{display:inline-block;flex:none;font-size:12px;white-space:nowrap;}
+#cfasa-about .cau-plan-row>a{white-space:nowrap;}
+#cfasa-about .cau-logo-tile img{width:100%;height:100%;max-height:125px;object-fit:contain;}
+#cfasa-about .cau-logo-grid{align-items:center;}
+#cfasa-about .cau-story-photo-fallback{min-height:155px;background:linear-gradient(120deg,#d8efee,#ffeab2);}
+#cfasa-about .cau-story-article .cau-story-source{margin-top:28px;}
+#cfasa-about .cau-story-article .cau-story-source a{color:#0a7378;text-decoration:underline;font-weight:700;}
+@media(max-width:1050px){#cfasa-about .cau-report-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:680px){#cfasa-about .cau-report-grid{grid-template-columns:1fr;}}
+
+
+/* 2026-12 About Us: all mastheads and picture banners bleed to both viewport edges.
+   Background is full-width; .cau-shell continues to constrain text. */
+#cfasa-about :is(.cau-header,.cau-hero,.cau-landing-hero,.cau-dark-cta){
+  position:relative;
+  width:100vw;
+  max-width:100vw;
+  margin-left:calc(50% - 50vw);
+  margin-right:calc(50% - 50vw);
+}
+/* Supporter cards: logo background and natural aspect ratio are preserved. */
+#cfasa-about .cau-logo-tile{
+  background:#fff;
+  padding:24px;
+  border:1px solid #dfe8ec;
+  min-height:150px;
+}
+#cfasa-about .cau-logo-tile img{
+  display:block;
+  width:auto;
+  max-width:100%;
+  max-height:96px;
+  height:auto;
+  object-fit:contain;
+}
+/* Full imported story content, with responsive figures and readable typography. */
+#cfasa-about .cau-story-article .wp-block-image,
+#cfasa-about .cau-story-article figure{margin:24px 0;}
+#cfasa-about .cau-story-article img{height:auto;max-width:100%;border-radius:12px;}
+#cfasa-about .cau-story-article figcaption{font-size:12px;color:#526777;margin-top:8px;}
+#cfasa-about .cau-story-article a:not(.cau-return-link){color:#087c82;text-decoration:underline;text-underline-offset:3px;}
+#cfasa-about .cau-story-article blockquote{border-left:4px solid #62c6c6;padding:10px 20px;margin:25px 0;background:#eef8f7;}
+#cfasa-about .cau-story-article .cau-story-incomplete{color:#7a5360;font-style:italic;font-size:14px;margin-top:24px;}
+@media(max-width:600px){#cfasa-about .cau-logo-tile{min-height:130px;padding:18px;}}
+
+
+/* ===== CFASA About Us: compact section navigation (matches Programs & Services) ===== */
+#cfasa-about .cau-header-inner{padding:16px 0 0;}
+#cfasa-about .cau-section-heading-group{display:flex;align-items:baseline;flex-wrap:wrap;gap:18px;}
+#cfasa-about .cau-section-heading-group h2{font-size:21px;line-height:1.25;font-weight:800;color:#fff;}
+#cfasa-about .cau-section-heading-group .cau-jump-label{margin:0;font-size:10px;color:#ffd02d;letter-spacing:.17em;font-weight:800;}
+#cfasa-about .cau-nav{margin:8px 0 0;border:0;gap:4px;display:flex;align-items:center;padding-bottom:7px;overflow-x:auto;}
+#cfasa-about .cau-nav a{padding:10px 13px 11px;border-bottom:3px solid transparent;border-radius:8px 8px 5px 5px;font-size:12px;font-weight:700;color:#eff7f9;line-height:1.3;}
+#cfasa-about .cau-nav a:hover{background:rgba(98,198,198,.18);}
+#cfasa-about .cau-nav a.is-active{background:rgba(98,198,198,.25);border-bottom-color:#ffd02d;color:#fff;}
+/* Breadcrumb now appears at top of image hero, not as a tall masthead. */
+#cfasa-about .cau-hero{min-height:290px;align-items:stretch;}
+#cfasa-about .cau-hero-inner{min-height:290px;padding:22px 0 38px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:50px;}
+#cfasa-about .cau-hero-crumbs{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font-size:12px;line-height:1.5;color:#e7f1f5;}
+#cfasa-about .cau-hero-crumbs a{color:#edf6f7;text-decoration:underline;text-underline-offset:3px;}
+#cfasa-about .cau-hero-crumbs [aria-current]{font-weight:700;}
+#cfasa-about .cau-hero h1{font-size:clamp(32px,3.2vw,47px);}
+#cfasa-about .cau-hero p{margin-top:9px;}
+/* About Us navy introduction card touches the BOTTOM edge of the image hero. */
+#cfasa-about .cau-landing-grid{min-height:650px;padding:45px 0 0;align-items:stretch;}
+#cfasa-about .cau-intro-panel{max-width:520px;width:100%;height:100%;align-self:stretch;justify-self:start;display:flex;flex-direction:column;justify-content:center;border-radius:25px 25px 0 0;padding:40px 42px 45px;margin:0;}
+#cfasa-about .cau-intro-panel .cau-intro-logo{flex-shrink:0;}
+#cfasa-about .cau-pill-stack{align-self:center;margin-block:35px;}
+#cfasa-about .cau-story-no-photo{grid-template-columns:1fr;max-width:950px;}
+#cfasa-about .cau-story-article{min-width:0;overflow-wrap:anywhere;}
+#cfasa-about .cau-story-article :is(h3,h4){margin-top:25px;}
+@media(max-width:780px){
+ #cfasa-about .cau-landing-grid{min-height:auto;padding:24px 0 0;gap:22px;grid-template-columns:1fr;}
+ #cfasa-about .cau-pill-stack{order:0;margin:0;max-width:100%;}
+ #cfasa-about .cau-intro-panel{order:1;max-width:none;justify-content:flex-start;min-height:0;padding:28px 28px 34px;border-radius:22px 22px 0 0;}
+}
+@media(max-width:550px){
+ #cfasa-about .cau-header-inner{padding:14px 0 0;}
+ #cfasa-about .cau-section-heading-group h2{font-size:19px;}
+ #cfasa-about .cau-nav{margin-top:8px;}
+ #cfasa-about .cau-nav a{padding:9px 11px 10px;font-size:11px;}
+ #cfasa-about .cau-hero,#cfasa-about .cau-hero-inner{min-height:255px;}
+ #cfasa-about .cau-hero-inner{padding:16px 0 30px;gap:40px;}
+ #cfasa-about .cau-hero-crumbs{font-size:11px;}
+}
+
+
+/* 2026-12-03 PATCH: match the shared Programs & Services second-nav separator.
+   The About Us heading is already compact; only its top divider was missing. */
+#cfasa-about .cau-header{
+  border-top:1px solid rgba(255,255,255,.16);
+}
+#cfasa-about .cau-header-inner{
+  box-sizing:border-box;
+}
+
+/* Make the intro card finish exactly at the picture hero's bottom.
+   Overflow clipping also prevents any navy extension reaching Our Values. */
+#cfasa-about .cau-landing-hero{
+  overflow:hidden;
+}
+#cfasa-about .cau-landing-hero > .cau-landing-grid{
+  align-items:stretch;
+  padding-bottom:0 !important;
+  margin-bottom:0 !important;
+}
+#cfasa-about .cau-landing-hero .cau-intro-panel{
+  position:relative;
+  align-self:stretch !important;
+  height:auto !important;
+  margin-bottom:0 !important;
+  border-radius:25px 25px 0 0;
+}
+/* Some themes assign extra space below the grid content. Bridge it with
+   matching navy, clipped to the hero so the card cannot leave a gap. */
+#cfasa-about .cau-landing-hero .cau-intro-panel::after{
+  content:"";
+  position:absolute;
+  top:calc(100% - 1px);
+  left:0;
+  right:0;
+  height:420px;
+  background:rgba(12,37,66,.94);
+  pointer-events:none;
+}
+
+/* Story archive: always show a proper 16:9 cover image or branded cover
+   instead of the previous blank gradient placeholder. */
+#cfasa-about .cau-story-card > img{
+  display:block;
+  width:100%;
+  height:170px;
+  object-fit:cover;
+  object-position:center;
+  background:#e4f2f1;
+}
+#cfasa-about .cau-story-card .cau-story-graphic-fallback{
+  display:flex;
+  width:100%;
+  height:170px;
+  padding:22px;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:flex-end;
+  gap:8px;
+  background:linear-gradient(115deg,#0c2542 0%,#19516a 74%,#218e91 100%);
+  color:white;
+  border-bottom:5px solid #ffd02d;
+}
+#cfasa-about .cau-story-graphic-fallback small{
+  color:#9fe1df;
+  text-transform:uppercase;
+  font-size:11px;
+  letter-spacing:.14em;
+  font-weight:800;
+}
+#cfasa-about .cau-story-graphic-fallback strong{
+  display:block;
+  max-width:95%;
+  font-family:Montserrat,Arial,sans-serif;
+  font-size:clamp(18px,1.5vw,24px);
+  line-height:1.2;
+  font-weight:800;
+}
+@media(max-width:780px){
+  #cfasa-about .cau-landing-hero .cau-intro-panel{border-radius:22px 22px 0 0;}
+}
+
+/* === CFASA Stories: uniform, clean reading layout — December 2026 === */
+/* Only story pages: does not change People, Supporters or other sections. */
+#cfasa-about .cau-story-reading-shell{
+  width:min(860px,calc(100% - 64px));
+  margin-inline:auto;
+  padding-top:42px;
+  padding-bottom:78px;
+}
+#cfasa-about .cau-story-reading-shell .cau-return-link{
+  margin-bottom:22px;
+  display:inline-block;
+}
+#cfasa-about .cau-story-lead-figure{
+  margin:0 0 36px;
+  width:100%;
+  height:370px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  border-radius:15px;
+  background:#f1f5f6;
+  border:1px solid #e4ebec;
+}
+#cfasa-about .cau-story-lead-figure img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+}
+#cfasa-about .cau-story-reading-body{
+  max-width:100%;
+  font-size:16px;
+  line-height:1.86;
+  color:#233340;
+  overflow-wrap:break-word;
+}
+#cfasa-about .cau-story-reading-body p{
+  margin:0 0 19px;
+}
+#cfasa-about .cau-story-reading-body :is(h2,h3,h4){
+  margin:30px 0 13px;
+  line-height:1.35;
+  color:var(--cau-navy);
+}
+#cfasa-about .cau-story-reading-body h2{font-size:24px;}
+#cfasa-about .cau-story-reading-body h3{font-size:19px;}
+#cfasa-about .cau-story-reading-body :is(ul,ol){margin:12px 0 23px;padding-left:28px;}
+#cfasa-about .cau-story-reading-body blockquote{
+  margin:27px 0;
+  border-left:4px solid var(--cau-cyan);
+  background:#f1f9f7;
+  padding:17px 20px;
+  border-radius:0 12px 12px 0;
+}
+#cfasa-about .cau-story-reading-body :is(blockquote p:last-child,li:last-child){margin-bottom:0;}
+#cfasa-about .cau-stories-intro{
+  margin:-12px 0 31px;
+  color:var(--cau-muted);
+  font-size:15px;
+}
+#cfasa-about .cau-story-grid{align-items:stretch;}
+#cfasa-about .cau-story-card{
+  height:100%;
+  min-height:352px;
+}
+#cfasa-about .cau-story-card > img{
+  height:180px;
+  width:100%;
+  object-fit:cover;
+  object-position:center;
+}
+#cfasa-about .cau-story-card-main{
+  padding:22px 21px 23px;
+}
+#cfasa-about .cau-story-card h3{
+  margin:0 0 10px;
+  font-size:20px;
+}
+#cfasa-about .cau-story-card a{margin-top:auto;}
+@media(max-width:700px){
+  #cfasa-about .cau-story-reading-shell{width:calc(100% - 36px);padding-top:30px;padding-bottom:52px;}
+  #cfasa-about .cau-story-lead-figure{height:260px;margin-bottom:28px;}
+  #cfasa-about .cau-story-reading-body{font-size:15px;line-height:1.8;}
+  #cfasa-about .cau-story-reading-body h2{font-size:22px;}
+}
