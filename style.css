@@ -1170,54 +1170,6 @@ main.external-resources .filter-options-container {
   cursor: pointer;
 }
 
-/* Refactor: Use news-and-media card and container for the workshops on demand page */
-
-/* News & Media Page Styles */
-section.has-filter-options .filter-options-container {
-    margin-bottom: 2rem;
-  
-  .simple-card-container {
-    display: flex;
-    align-items: flex-start;
-    flex-wrap: wrap;
-    gap: 32px;
-    max-width: 1400px;
-  }
-
-  .simple-card {
-    display: flex;
-    width: 437.333px;
-    flex-direction: column;
-    align-items: center;
-    align-self: stretch;
-    border-radius: 20px;
-    background: var(--wp--preset--color--white, #fff);
-    overflow: clip;
-  }
-
-  .simple-card-body{
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: flex-start;
-    flex: 1 0 0;
-    align-self: stretch;
-    padding: 1rem;
-
-    .tiny-hint {
-      color: var(--wp--preset--color--cyan-cfasa-dark);
-    }
-  }
-
-  .simple-card:hover {
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
-  }
-
-  .simple-card-image img {
-    object-fit: cover;
-  }
-
-}
 
 /* 
 ==========================
