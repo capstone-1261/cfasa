@@ -205,3 +205,18 @@ add_filter( 'template_include', function( $template ) {
     }
     return $template;
 }, 999 );
+function cfasa_register_fundraising_event() {
+    register_post_type('fundraising-event', array(
+        'labels' => array(
+            'name' => 'Fundraising Events',
+            'singular_name' => 'Fundraising Event',
+        ),
+        'public' => true,
+        'has_archive' => true,
+        'show_in_rest' => true,
+        'menu_icon' => 'dashicons-calendar-alt',
+        'supports' => array('title', 'editor', 'thumbnail'),
+    ));
+}
+
+add_action('init', 'cfasa_register_fundraising_event');
