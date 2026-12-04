@@ -12,11 +12,11 @@ Custom Global Styles (Outside of JSON Capabilities
 */
 
 html {
-    scroll-behavior: smooth;
-    /* font smoothing only works on macOS*/
-    font-smooth: always;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  /* font smoothing only works on macOS*/
+  font-smooth: always;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
@@ -28,9 +28,9 @@ body {
 }
 
 section {
-    width: min(calc(100% - 2rem), 1400px);
-    margin-inline: auto;
-    padding: var(--wp--preset--spacing--x-large) 0;
+  width: min(calc(100% - 2rem), 1400px);
+  margin-inline: auto;
+  padding: var(--wp--preset--spacing--x-large) 0;
 }
 
 .section-heading {
@@ -64,7 +64,7 @@ section {
 
 [data-filter-item][hidden],
 [data-filter-empty][hidden] {
-    display: none !important;
+  display: none !important;
 }
 
 /* Responsive font sizes */
@@ -85,21 +85,21 @@ h2 {
 }
 
 h5 {
-    color: var(--wp--preset--color--white);
-    font-family: "Montserrat", sans-serif;
-    font-style: normal;
-    font-weight: 600;
-    line-height: 20px;
+  color: var(--wp--preset--color--white);
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 20px;
 }
 
 .tiny-hint {
-    font-family: "Montserrat", sans-serif;
-    font-style: normal;
-    font-weight: 700;
-    font-size: 13px;
-    line-height: 18px;
-    letter-spacing: 1.4px;
-    text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
 }
 
 .eyebrow {
@@ -107,17 +107,100 @@ h5 {
 }
 
 .small-condensed{
-    font-size: 13px;
-    font-family: "Arial", sans-serif;
-    font-weight: 400;
-    line-height: 19px;
+  font-size: 13px;
+  font-family: "Arial", sans-serif;
+  font-weight: 400;
+  line-height: 19px;
+}
+
+section.flex-row{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+/* Form Elements / Forminator*/
+.form-field,
+form p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  width: 100%;
+  max-width: 624px;
+}
+
+/* Label */
+form label, .forminator-label {
+  font-family: Arial, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  color: #0C2542;
+}
+
+/* Ensure inputs stretch inside the flex wrapper */
+form input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]),
+form textarea,
+form select {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.forminator-edit-module {
+  display: none !important;
+}
+
+
+/* 
+==========================
+PAGE: HOME / FRONT-PAGE
+========================== 
+*/
+  main.home-page section.stay-connected .stay-connected-container {
+    display: flex;
+    
+    gap: 1rem;
+    justify-content: space-between;
   }
 
-  /* 
-  ==========================
-  PAGE: Single News Article 
-  ========================== 
-  */
+  main.home-page section.stay-connected div.social-links{
+    display: flex;
+    align-items: center;
+  }
+
+  main.home-page section.stay-connected a.social-link{
+    display: flex;
+    width: 6.6875rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+
+    color: var(--Navy-Blue-CFASA, #0C2542);
+    text-align: center;
+    /* Paragraph */
+    font-family: Arial;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.625rem; /* 162.5% */
+  }
+
+  main.home-page a.social-link svg{
+    width: 3rem;
+    height: 3rem;
+  }
+
+
+/* 
+==========================
+TEMPLATE: Single News Article 
+========================== 
+*/
   main.single-news-article {
     .single-news-article-header {
       display: flex;
@@ -146,12 +229,12 @@ h5 {
     }
   }
 
-  /* 
-  ==========================
-  PAGE: 404 - Page Not Found
-  ========================== 
-  */
-
+  
+/* 
+==========================
+PAGE: 404 - Page Not Found
+========================== 
+*/
   section.error-404 {
     display: flex;
     flex-direction: column;
@@ -310,12 +393,20 @@ a.event-card__title-link {
   align-items: center;
 }
 
-section.page-shoutout {
+/* Eventin Monthly Calendar Customizations */
+/* .etn-mcal__day-events a.etn-mcal__chip {
+  color: var(--wp--preset--color--faded-navy-blue-cfasa);
+  background-color: var(--wp--preset--color--cyan-cfasa);
+} */
+
+
+div.page-shoutout {
   border-radius: 20px;
   display: flex;
   align-items: center;
   gap: var(--wp--preset--spacing--large);
   padding: 3rem 0;
+  width: calc(50% - 1rem);
 }
 
 
@@ -339,7 +430,12 @@ section.page-shoutout div.page-shoutout__content div.page-shoutout__text p{
   color: var(--wp--preset--color--navy-blue-cfasa);
 }
 
-/* Single Event Page Template Custom Styles : Eventin Custom Template */
+
+/* 
+==========================
+TEMPLATE: Single Event Page using Eventin Custom Template
+========================== 
+*/
 
 .etn-faq-style-2 {
   background-color: unset;
@@ -369,12 +465,11 @@ section.page-shoutout div.page-shoutout__content div.page-shoutout__text p{
 
 
 
-    /* 
-  ==========================
-  Button Styles
-  ========================== 
-  */
-
+  /* 
+==========================
+Button Styles
+========================== 
+*/
   /* Primary Button - Dark */
   a.primary-btn {
     box-sizing: border-box;
@@ -484,7 +579,7 @@ section.page-shoutout div.page-shoutout__content div.page-shoutout__text p{
     white-space: nowrap;
   }
 
-  /* Link Text  */
+  /* Link Text  - might not use this one */
   a.link-text {
     font-family: "Montserrat", sans-serif;
     font-size: 14px;
@@ -501,7 +596,36 @@ section.page-shoutout div.page-shoutout__content div.page-shoutout__text p{
       border-bottom: 2px inset var(--wp--preset--cyan-cfasa, #00B2CA);
       color: var(--wp--preset--color--faded-navy-blue-cfasa, #0c2542);
     }
-    
+  }
+
+  /* Form Submit Button for Forminator Forms */
+  .btn-form-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 24px;
+    border-radius: 24px;
+    background: var(--wp--preset--color--navy-blue-cfasa, #0c2542);
+    color: var(--wp--preset--color--white, #fff);
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+
+    &:hover {
+      background-color: var(--wp--preset--color--faded-navy-blue-cfasa, #0c2542);
+      transition: background-color 0.6s ease;
+      cursor: pointer;
+    }
+
+    &:active {
+      background: var(--wp--preset--color--faded-navy-blue-cfasa, #0c2542);
+      box-shadow: 0 3px 7.4px 0 rgba(0, 0, 0, 0.65) inset;
+    }
   }
 
 /* 
@@ -1005,7 +1129,6 @@ footer nav.footer-social ul li {
   }
 }
 
-/* Ensure social media icon links have a box around the whole icon */
 .footer-social a {
   display: inline-flex;
   align-items: center;
@@ -1024,7 +1147,6 @@ nav.footer-legal #menu-footer-nav{
   border-top: 1px solid var(--wp--preset--color--not-quite-white);
   margin: 0;
   padding: var(--wp--preset--spacing--small) 0;
-
 }
 
 nav.footer-legal a {
