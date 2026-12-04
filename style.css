@@ -148,6 +148,34 @@ h5 {
 
   /* 
   ==========================
+  PAGE: 404 - Page Not Found
+  ========================== 
+  */
+
+  section.error-404 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    text-align: center;
+    color: var(--wp--preset--color--white);
+    background: var(--wp--preset--color--navy-blue-cfasa);
+    height: 65vh;
+    padding: 0;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  section.error-404 h1 {
+    font-size: clamp(24px, 2.25vw, 32px);
+    font-weight: 800;
+    margin-bottom: 14px;
+    color: var(--wp--preset--color--yellow-cfasa);
+  }
+
+  /* 
+  ==========================
   PAGE: Events & Workshops
   ========================== 
   */
@@ -378,6 +406,18 @@ section.page-shoutout div.page-shoutout__content div.page-shoutout__text p{
     &:active {
       background: var(--wp--preset--color--faded-navy-blue-cfasa, #0c2542);
       box-shadow: 0 3px 7.4px 0 rgba(0, 0, 0, 0.65) inset;
+    }
+  }
+
+  a.primary-btn.primary-btn-light {
+    border: 1px solid var(--wp--preset--color--white, #fff);
+    background: var(--wp--preset--color--white, #fff);
+    color: var(--wp--preset--color--navy-blue-cfasa, #0c2542);
+
+    &:hover {
+      background-color: var(--wp--preset--color--faded-navy-blue-cfasa, #0c2542);
+      color: var(--wp--preset--color--white, #fff);
+      transition: all 0.6s ease;
     }
   }
 
@@ -1067,22 +1107,53 @@ div.footer-copyright {
 
 /* 
 ==========================
-Filter Options Styles - for pages with filterable content (e.g., Resources)
+Filter Options Styles - for pages with filterable content (e.g., Resources, Workshops on Demand)
 ========================== 
 */
 
-.filter-options-container {
+main.news-media .filter-options-container, 
+main.workshops-on-demand .filter-options-container, 
+main.external-resources .filter-options-container {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--wp--preset--spacing--small);
-  margin-bottom: var(--wp--preset--spacing--large);
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-bottom: 2rem;
 }
 
 .filter-options {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--wp--preset--spacing--small);
+  gap: 0.5rem;
+}
+
+.filter-option {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--wp--preset--color--faded-navy-blue-cfasa, #213e5b);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--wp--preset--color--navy-blue-cfasa, #0c2542);
+  cursor: pointer;
+}
+
+.filter-option:hover,
+.filter-option[aria-pressed="true"] {
+  background: var(--wp--preset--color--navy-blue-cfasa, #0c2542);
+  color: #fff;
+}
+
+.filter-clear {
+  padding: 0.5rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--wp--preset--color--navy-blue-cfasa, #0c2542);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.filter-clear:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
 }
 
 .filter-option {
@@ -1097,6 +1168,55 @@ Filter Options Styles - for pages with filterable content (e.g., Resources)
   font-size: 14px;
   line-height: 1.45;
   cursor: pointer;
+}
+
+/* Refactor: Use news-and-media card and container for the workshops on demand page */
+
+/* News & Media Page Styles */
+section.has-filter-options .filter-options-container {
+    margin-bottom: 2rem;
+  
+  .simple-card-container {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 32px;
+    max-width: 1400px;
+  }
+
+  .simple-card {
+    display: flex;
+    width: 437.333px;
+    flex-direction: column;
+    align-items: center;
+    align-self: stretch;
+    border-radius: 20px;
+    background: var(--wp--preset--color--white, #fff);
+    overflow: clip;
+  }
+
+  .simple-card-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex: 1 0 0;
+    align-self: stretch;
+    padding: 1rem;
+
+    .tiny-hint {
+      color: var(--wp--preset--color--cyan-cfasa-dark);
+    }
+  }
+
+  .simple-card:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  .simple-card-image img {
+    object-fit: cover;
+  }
+
 }
 
 /* 
