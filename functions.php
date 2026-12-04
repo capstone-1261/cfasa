@@ -193,3 +193,18 @@ if (file_exists($about_core)) {
 
 
 
+
+
+
+
+
+
+
+/* TEMPORARY — Capstone Story Demo */
+/* if (is_admin()) {
+    $cfasa_demo_file = get_stylesheet_directory() . '/includes/cfasa-demo-story-once.php';
+
+    if (file_exists($cfasa_demo_file)) {
+        require_once $cfasa_demo_file;
+    }
+} */
