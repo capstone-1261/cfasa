@@ -20,9 +20,9 @@ $resource_tags = $resource_ids
   )
   : array();
 ?>
-<main>
+<main class="external-resources" data-filter-group>
 
-<section class="external-resources" data-filter-group>
+<section class="external-resources has-filter-options" data-filter-group>
 
   <!-- Filter options -->
   <div class="filter-options-container">
