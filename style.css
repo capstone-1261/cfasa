@@ -17,6 +17,7 @@ html {
   font-smooth: always;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  margin-top: 0px;
 }
 
 body {
@@ -141,7 +142,13 @@ font-style: normal;
 font-weight: 400;
 font-size: 12px;
 line-height: 19px;
-color: #0c254294;
+color: #0c2542cb !important;
+  a{
+    color: var(--wp--preset--color--cyan-cfasa-dark);
+  }
+  .forminator-checkbox__label{
+    color: #0c2542cb;
+  }
 }
 
 .forminator-label.forminator-repeater-label {
@@ -162,7 +169,8 @@ span.forminator-repeater-label::after{
   display: block;
   width: 100%;
   height: 1px;
-  background: linear-gradient(to right, var(--wp--preset--color--cyan-cfasa), var(--wp--preset--color--yellow-cfasa));
+  /* background: linear-gradient(to right, var(--wp--preset--color--cyan-cfasa), var(--wp--preset--color--yellow-cfasa)); */
+  background: var(--wp--preset--color--navy-blue-cfasa);
   opacity: .25;
   
 }
@@ -191,6 +199,24 @@ span.forminator-repeater-label::after{
   border-radius: 6px;
 }
 
+/* Allow the contact form to be responsive */
+form#forminator-module-529 {
+  display:flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 4rem;
+}
+
+form#forminator-module-529 .forminator-row, .forminator-no-margin {
+  flex: 1 1 35%;
+}
+
+#name-1 div.forminator-no-margin, .forminator-row.forminator-no-margin .forminator-col.forminator-col-md-6  {
+  margin-bottom: 0 !important;
+}
+
+
 
 
 /* Ensure inputs stretch inside the flex wrapper */
@@ -213,14 +239,29 @@ PAGE: HOME / FRONT-PAGE
 */
   main.home-page section.stay-connected .stay-connected-container {
     display: flex;
-    
-    gap: 1rem;
-    justify-content: space-between;
+    flex-direction: column;
+    row-gap: 4rem;
+    @container (min-width: 930px) {
+      flex-direction: row;
+      justify-content: space-between;
+    }
   }
+
 
   main.home-page section.stay-connected div.social-links{
     display: flex;
     align-items: center;
+
+    & .social-link a:hover {
+      filter: brightness(1.3);
+
+      svg path{
+        fill: var(--wp--preset--color--yellow-cfasa, #F9D923);
+        transition: fill 0.3s ease;
+        
+      }
+      
+    }
   }
 
   main.home-page section.stay-connected a.social-link{
@@ -247,9 +288,6 @@ PAGE: HOME / FRONT-PAGE
     height: 3rem;
   }
 
-  section.stay-connected .small-contact-form {
-    max-width: 600px; 
-  }
 
 
 /* 
@@ -738,6 +776,8 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
+    min-height: 84px;
+    height: 94;
 
 }
 
@@ -751,16 +791,34 @@ header a {
     align-items: center;
     justify-content: space-between;
     position: relative;
+    padding: 1rem 0;
 }
 
 /* Logo size responds to screen size */
 .header-container .site-logo .header-logo svg {
-  width: 100%;
-  height: 70%;
+  width: 125px;
+  height: auto;
+  transition: width 0.2s ease;
 }
 
-.header-container .site-logo {
-  padding: var(--wp--preset--spacing--small) var(--wp--preset--spacing--base);
+/* Navigation styles for the scrolled header */
+.site-header.is-scrolled .header-container .site-logo .header-logo svg {
+  width: 90px;
+}
+
+div.site-logo {
+  padding: 0 2rem;
+}
+
+
+header.site-header.is-scrolled {
+  #primary-menu {
+    padding-bottom: 0.6rem;
+  }
+
+  div.site-logo {
+    padding: 0 1rem;
+  }
 }
 
 header nav.main-navigation {
@@ -885,8 +943,8 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
   font-size: 1.6rem;
 }
 
-.submenu-toggle[aria-expanded="true"] span.arrow {
-  transform: rotate(90deg);
+.submenu-toggle[aria-expanded="true"] svg.arrow {
+  transform: rotate(-45deg);
   color: var(--wp--preset--color--yellow-cfasa)
 }
 
@@ -897,7 +955,7 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
   background-color: var(--wp--preset--color--faded-navy-blue-cfasa);
   border: 1px solid var(--wp--preset--color--yellow-cfasa);
   border-radius: 26px;
-  padding-top: var(--wp--preset--spacing--large);
+  padding-top: var(--wp--preset--spacing--small);
 }
 
 .nav-menu li.is-open > .sub-menu {
@@ -906,10 +964,12 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
 
 .nav-menu .sub-menu a {
   padding: 0.5rem 1rem;
-  font-size: 0.9rem;
+  font-size: 12px;
   white-space: normal;
   overflow-wrap: normal;
   min-width: 0;
+  letter-spacing: 0.03em;
+  font-weight: 400;
 }
 
 /* Navigation - Small Screens up to 929px */
@@ -928,7 +988,6 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
   nav.main-navigation.is-mobile-open .nav-menu > li.menu-item {
     margin-bottom: var(--wp--preset--spacing--large);
     width: 100%;
-
   }
 
   nav.main-navigation.is-mobile-open .menu-item-row > a,
@@ -945,7 +1004,10 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
     min-height: 44px;
     padding: 0;
     border-radius: 26px;
-    background-color: var(--wp--preset--color--cyan-cfasa);
+    background-color: var(--wp--preset--color--navy-blue-cfasa);
+    svg {
+      fill: var(--wp--preset--color--yellow-cfasa);
+    }
   }
 
   .menu-item-has-children {
@@ -958,10 +1020,6 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
     line-height: 1;
   }
 
-  nav.main-navigation.is-mobile-open .submenu-toggle[aria-expanded="true"] {
-    background-color: var(--wp--preset--color--yellow-cfasa);
-  }
-
   nav.main-navigation.is-mobile-open .nav-menu .sub-menu a {
     min-height: 52px;
     padding-top: 14px;
@@ -971,8 +1029,20 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
   }
 }
 
+#dropdown-menu-indicator-icon-outer-ring {
+  fill: var(--wp--preset--color--navy-blue-cfasa);
+}
+
 /* Navigation - Larger Screen Breakpoint shows the nav menu with smaller text */
 @media (min-width: 930px) {
+
+  .site-header.is-scrolled .header-container {
+    align-items: flex-end;
+  }
+
+  .site-header.is-scrolled nav.main-navigation {
+    top: 0;
+  }
 
   .menu-toggle {
     display: none;
@@ -989,7 +1059,7 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
   }
 
   .nav-menu a {
-    font-weight: 500;
+    font-weight: 300;
     font-size: 12px;
   }
 
@@ -1047,7 +1117,6 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
 /* Navigation - Large Screens (1200px and up) shows the full size nav menu */
 @media (min-width: 1200px) {
   .nav-menu a {
-    font-weight: 500;
     font-size: 14px;
     }
 

@@ -4,17 +4,6 @@
 
 <main class="home-page">
 
-    <?php
-    if (have_posts()) {
-
-        while (have_posts()) {
-            the_post();
-
-            the_content();
-        }
-
-    }
-    ?>
     <section class="featured-events">
         <div class="section-heading">
             <span>Featured Events & Workshops</span>

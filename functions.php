@@ -24,7 +24,9 @@ function centre_autism_theme_styles() {
 
     wp_enqueue_style(
         'centre-autism-style',
-        get_stylesheet_uri()
+        get_stylesheet_uri(),
+        array(),
+        filemtime(get_stylesheet_directory() . '/style.css')
     );
 }
 function centre_autism_acf_json_save_point($path) {
@@ -167,7 +169,7 @@ function theme_enqueue_scripts() {
     'theme-navigation',
     get_template_directory_uri() . '/js/navigation.js',
     array(),
-    '1.0',
+    filemtime(get_template_directory() . '/js/navigation.js'),
     true
   );
 }
