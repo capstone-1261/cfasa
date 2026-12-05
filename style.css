@@ -144,15 +144,29 @@ line-height: 19px;
 color: #0c254294;
 }
 
-.forminator-label {
-  font-family: Arial, sans-serif;
+.forminator-label.forminator-repeater-label {
+  font-family: Montserrat, sans-serif;
   font-style: normal;
-  font-weight: 400;
-  font-size: 13px;
-  line-height: 19px;
-  color: #0C2542;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 1.2px;
   cursor:  unset !important;
+  text-transform: uppercase;
+  color: var(--wp--preset--color--faded-navy-blue-cfasa);
+  margin-top: 3rem;
 }
+
+span.forminator-repeater-label::after{
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(to right, var(--wp--preset--color--cyan-cfasa), var(--wp--preset--color--yellow-cfasa));
+  opacity: .25;
+  
+}
+
 
 .forminator-textarea {
   font-family: Arial, sans-serif;

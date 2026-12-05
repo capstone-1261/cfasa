@@ -91,7 +91,9 @@
                 <?php echo do_shortcode( '[forminator_form id="526"]' ); ?>
             </div>
          </div>
-
+        
+         <div id="contact-us" >
+            <span class="section-heading">Contact Form</span></div>
          <div class="small-contact-form">
             <h2>Contact Us</h2>
             <p>Have questions or want to learn more? Fill out the form below and we'll get back to you as soon as possible.</p>
