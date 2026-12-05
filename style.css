@@ -131,15 +131,53 @@ form p {
   max-width: 624px;
 }
 
-/* Label */
-form label, .forminator-label {
+input .forminator-input,textarea .forminator-input,select .forminator-input {
+  background-color: var(--wp--preset--color--white);
+}
+
+.forminator-description, .forminator-consent__label {
+font-family: Arial, sans-serif;
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 19px;
+color: #0c254294;
+}
+
+.forminator-label {
   font-family: Arial, sans-serif;
   font-style: normal;
   font-weight: 400;
   font-size: 13px;
   line-height: 19px;
   color: #0C2542;
+  cursor:  unset !important;
 }
+
+.forminator-textarea {
+  font-family: Arial, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  border-radius: 6px;
+  min-height: 200px;
+}
+
+.select2-selection {
+  font-family: Arial, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 19px;
+  border-radius: 6px;
+}
+
+.forminator-error-message {
+  border-radius: 6px;
+}
+
+
 
 /* Ensure inputs stretch inside the flex wrapper */
 form input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]),
@@ -193,6 +231,10 @@ PAGE: HOME / FRONT-PAGE
   main.home-page a.social-link svg{
     width: 3rem;
     height: 3rem;
+  }
+
+  section.stay-connected .small-contact-form {
+    max-width: 600px; 
   }
 
 
