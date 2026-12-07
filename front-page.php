@@ -103,6 +103,8 @@
 
 
     </section>
+    <!-- promo banner -->
+     <?php get_template_part( 'parts/promo-banner' ); ?>
 
 
 <?php get_footer(); ?>

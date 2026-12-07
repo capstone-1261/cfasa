@@ -61,6 +61,7 @@ section {
 .promo-banner div.wp-block-group{
   width: min(calc(100% - 2rem), 1400px);
   margin: auto;
+
 }
 
 [data-filter-item][hidden],
@@ -264,30 +265,34 @@ PAGE: HOME / FRONT-PAGE
   /* Hero Banner */
   section.hero-section {
     color: var(--wp--preset--color--white);
-    padding: 4rem 1rem;
     display: flex;
-
-    background: url("/wp-content/themes/cfasab-theme/img/hero.png") no-repeat bottom right;
+    background:
+      linear-gradient(rgba(12, 37, 66, 0.55), rgba(12, 37, 66, 0.55)),
+      url("/wp-content/themes/cfasab-theme/img/hero.png") no-repeat bottom right;
     background-attachment: fixed;
     background-size: cover;
-    margin:0;
-    width: calc(100% - 2rem);
-    overflow: hidden;
-    min-height: 16vh;
-    background-color: #0c25428c;
+    min-height: 14vh;
+    background-color: #0c2542b0;
+    width: 100%;
   }
-
 
   section.hero-section h1, section.hero-section h2 {
     color: var(--wp--preset--color--white);
+    margin-bottom: 0;
+    max-width: 580px;
   }
+
   section.hero-section .hero-content.flex-row {
-    width: min(calc(100% - 2rem), 1200px);
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: space-between;
-    align-items: center;
+    /* max-width: 1400px; */
+    gap: 2rem;
+    width: min(calc(100% - 2rem), 1400px);
+    margin-inline: auto;
+    align-items: flex-end;
+
   }
 
   main.home-page section.stay-connected .stay-connected-container {
