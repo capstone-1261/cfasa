@@ -65,7 +65,7 @@ function cfasa_programs_services_styles() {
         'independent-living-skills-employment',
         'inclusive-post-secondary-education-services',
         'summer-programming',
-        'rent-our-kitchen-space'
+        'rent-our-kitchen-space',
     ) ) ) {
 
         wp_enqueue_style(

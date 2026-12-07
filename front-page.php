@@ -10,7 +10,71 @@
                 <h2>Offering Programs and Services in Edmonton and Calgary</h2>
             </div>
             
-            <a href="/about-us" class="primary-btn primary-btn-light">Learn More</a>
+            <a href="/programs-services" class="primary-btn primary-btn-light">Explore All Programs</a>
+        </div>
+    </section>
+
+    <section class="featured-programs">
+        <div class="section-heading">
+            <span>Featured Programs</span>
+        </div>
+
+        <div id="cfasa-ps" class="ps-service-grid">
+            <article class="ps-service-card">
+                <a class="ps-service-image" href="http://localhost:10016/programs-services/early-childhood-services/">
+                <img alt="" loading="lazy" src="http://localhost:10016/wp-content/themes/cfasab-theme/img/iStock-671260408-e1619208651567-480x220.jpg"/>
+                </a>
+                <div class="ps-service-body">
+                    <h3>Early Childhood Services</h3>
+                    <p>CFASA offers early childhood education for children with developmental disabilities in Edmonton and Calgary.</p>
+                    <a href="http://localhost:10016/programs-services/early-childhood-services/">
+                    Learn More
+                    <span aria-hidden="true">
+                    →
+                    </span>
+                    </a>
+                </div>
+            </article>
+
+            <article class="ps-service-card">
+                <a class="ps-service-image" href="http://localhost:10016/programs-services/professional-services/">
+                <img alt="" loading="lazy" src="http://localhost:10016/wp-content/themes/cfasab-theme/img/BCBM-Image-e1756150081945-480x220.png"/>
+                </a>
+                <div class="ps-service-body">
+                <h3>
+                Professional Services
+                </h3>
+                <p>
+                Support across behaviour, communication, social skills, physical and cognitive abilities, and daily living.
+                </p>
+                <a href="http://localhost:10016/programs-services/professional-services/">
+                Learn More
+                <span aria-hidden="true">
+                →
+                </span>
+                </a>
+                </div>
+            </article>
+
+            <article class="ps-service-card">
+                <a class="ps-service-image" href="http://localhost:10016/programs-services/diagnostic-services/">
+                <img height="150" alt="" loading="lazy" src="http://localhost:10016/wp-content/themes/cfasab-theme/img/resources.png"/>
+                </a>
+                <div class="ps-service-body">
+                <h3>
+                Diagnostic Services
+                </h3>
+                <p>
+                Comprehensive, multidisciplinary autism assessments for children aged 2 to 8 years old.
+                </p>
+                <a href="http://localhost:10016/programs-services/diagnostic-services/">
+                Learn More
+                <span aria-hidden="true">
+                →
+                </span>
+                </a>
+                </div>
+            </article>
         </div>
     </section>
 
@@ -99,8 +163,6 @@
             <?php echo do_shortcode( '[forminator_form id="529"]' ); ?>
         </div>
     </section>
-
-
 
     </section>
     <!-- promo banner -->
