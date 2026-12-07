@@ -17,11 +17,15 @@ $workshop_year = get_field( 'workshop_year' );
 
   <div class="workshop-card-body">
     <span class="eyebrow tiny-hint">Aide Canada</span>
-    <h3 class="workshop-card-title"><?php echo esc_html( $workshop_title ); ?></h3>
+    <h3 class="workshop-card-title">
+      <?php echo esc_html( $workshop_title ); ?>
+    </h3>
     <?php if ( $workshop_link ) : ?>
-      <a href="<?php echo esc_url( $workshop_link ); ?>" class="small-condensed" target="_blank" rel="noopener noreferrer">Workshop Link: <?php echo esc_url( $workshop_link ); ?></a>
+      <a href="<?php echo esc_url( $workshop_link ); ?>"    class="outline-btn" 
+      target="_blank" 
+      rel="noopener noreferrer">
+      Watch Now</a>
     <?php endif; ?>
-    <a href="<?php echo esc_url( $workshop_link ); ?>" class="workshop-card-link">View Workshop</a>
   </div>
 
 

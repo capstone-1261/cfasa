@@ -1579,6 +1579,7 @@ main.external-resources .filter-options-container {
   font-size: 14px;
   line-height: 1.45;
   cursor: pointer;
+  text-decoration: none;
 }
 
 
