@@ -29,8 +29,7 @@ foreach ( $workshops->posts as $workshop ) {
 
   <!-- Filter options -->
   <div class="filter-options-container">
-    <span class="h3">Browse Workshops</span>
-    <p>Explore past recordings by year</p>
+    <span class="h3">Filter by Year:</span>
     <div class="filter-options">
       <?php foreach ( $workshop_year_anchors as $year => $anchor ) : ?>
         <a class="filter-option" href="#<?php echo esc_attr( $anchor ); ?>"><?php echo esc_html( $year ); ?></a>
