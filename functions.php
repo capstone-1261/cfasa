@@ -24,7 +24,9 @@ function centre_autism_theme_styles() {
 
     wp_enqueue_style(
         'centre-autism-style',
-        get_stylesheet_uri()
+        get_stylesheet_uri(),
+        array(),
+        filemtime(get_stylesheet_directory() . '/style.css')
     );
 }
 function centre_autism_acf_json_save_point($path) {
@@ -51,9 +53,7 @@ add_action( 'init', 'cfasa_enable_page_features' );
 
 
 
-
 /*  Programs & Services CSS  */
-
 function cfasa_programs_services_styles() {
 
     if ( is_page( array(
@@ -65,7 +65,7 @@ function cfasa_programs_services_styles() {
         'independent-living-skills-employment',
         'inclusive-post-secondary-education-services',
         'summer-programming',
-        'rent-our-kitchen-space'
+        'rent-our-kitchen-space',
     ) ) ) {
 
         wp_enqueue_style(
@@ -77,21 +77,12 @@ function cfasa_programs_services_styles() {
 
     }
 }
-
 require_once get_stylesheet_directory() . '/includes/cfasa-programservices-loader.php';
-
-
-
-
-
-
 add_action('wp_enqueue_scripts', 'cfasa_programs_services_styles');
-
-
 /* End of Programs & Services CSS  */
 
-/* Get Involved CSS */
 
+/* Get Involved CSS */
 function cfasa_get_involved_styles() {
 
     if ( is_page(array(
@@ -113,13 +104,11 @@ function cfasa_get_involved_styles() {
 
     }
 }
-
 add_action('wp_enqueue_scripts', 'cfasa_get_involved_styles');
-
 /* End of Get Involved CSS */
 
-/* Resources CSS */
 
+/* Resources CSS */
 function cfasa_resources_styles() {
 
     if ( is_page(array(
@@ -137,10 +126,31 @@ function cfasa_resources_styles() {
 
     }
 }
-
 add_action('wp_enqueue_scripts', 'cfasa_resources_styles');
+/* End of Resources CSS */
 
 
+// Events & Workshops CSS
+function cfasa_events_workshops_styles() {
+    if ( is_page(array(
+        'workshops-on-demand',
+        'personalized-workshops'
+    ) ) ) {
+
+        wp_enqueue_style(
+            'cfasa-events-workshops',
+            get_theme_file_uri('/css/events-and-workshops.css'),
+            array('centre-autism-style'),
+            '1.0.0'
+        );
+
+    }
+}
+add_action('wp_enqueue_scripts', 'cfasa_events_workshops_styles');
+// End of Events & Workshops CSS
+
+
+// Enqueue the JavaScript file for content filters - used on resources, news-media, and workshops-on-demand pages
 function cfasa_enqueue_content_filters() {
     wp_enqueue_script(
         'cfasa-content-filters',
@@ -150,7 +160,6 @@ function cfasa_enqueue_content_filters() {
         true
     );
 }
-
 add_action( 'wp_enqueue_scripts', 'cfasa_enqueue_content_filters' );
 
 
@@ -160,12 +169,43 @@ function theme_enqueue_scripts() {
     'theme-navigation',
     get_template_directory_uri() . '/js/navigation.js',
     array(),
-    '1.0',
+    filemtime(get_template_directory() . '/js/navigation.js'),
     true
   );
 }
 add_action( 'wp_enqueue_scripts', 'theme_enqueue_scripts' );
 
+
+// Eventin Template Builder Integration
+    //Feeds the event's _thumbnail_id directly to cover. When the Cover block inside Template Builder asks for _thumbnail_id, this filter hands it the image url from the active event, preserving the navy-blue-cfasa overlay.
+    add_filter( 'get_post_metadata', function( $value, $object_id, $meta_key, $single ) {
+        // Only intercept _thumbnail_id when rendering an Eventin Template Builder post on a single event page
+        if ( '_thumbnail_id' === $meta_key && is_singular( 'etn' ) && get_post_type( $object_id ) === 'etn-template' ) {
+            $event_id = get_queried_object_id();
+            if ( $event_id ) {
+                $event_thumb = get_post_meta( $event_id, '_thumbnail_id', true );
+                if ( $event_thumb ) {
+                    return $single ? (int) $event_thumb : [ (int) $event_thumb ];
+                }
+            }
+        }
+
+        return $value;
+    }, 10, 4 );
+
+    // This filter ensures that when a single event page is displayed, the template used is 'single-etn.php' if it exists in the theme directory. If the custom template is not found, it falls back to the default template.
+    add_filter( 'template_include', function( $template ) {
+        if ( is_singular( 'etn' ) ) {
+            $custom_template = locate_template( 'single-etn.php' );
+            if ( $custom_template ) {
+                return $custom_template;
+            }
+        }
+        return $template;
+    }, 999 );
+
+    
+// Register Custom Post Type for Fundraising Events
 function cfasa_register_fundraising_event() {
     register_post_type('fundraising-event', array(
         'labels' => array(

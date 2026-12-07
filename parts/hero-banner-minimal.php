@@ -1,7 +1,9 @@
 <?php
 // 1. Fetch and escape native WordPress data
 $subtitle = has_excerpt() ? esc_html( get_the_excerpt() ) : '';
-$minimal_bg_image = get_the_post_thumbnail_url( get_the_ID(), 'full' );
+$minimal_bg_image = get_the_post_thumbnail( get_the_ID(), 'full' );
+
+
 
 // 2. Build dynamic background JSON (Featured Image if set, otherwise #189696 teal fallback)
 if ( $minimal_bg_image ) {
@@ -38,4 +40,17 @@ $hero_markup = <<<HTML
 <!-- /wp:cover -->
 HTML;
 
-echo do_blocks( $hero_markup );
+
+$blocks = parse_blocks( $hero_markup );
+$context = [
+    'postId'   => get_the_ID(),
+    'postType' => get_post_type(),
+];
+
+foreach ( $blocks as $block ) {
+    if ( ! empty( $block['blockName'] ) ) {
+        echo ( new WP_Block( $block, $context ) )->render();
+    }
+}
+
+?>

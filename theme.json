@@ -149,17 +149,17 @@
 				{
 					"name": "H1",
 					"slug": "h1",
-					"size": "2rem"
+					"size": "2.25rem"
 				},
 				{
 					"name": "H2",
 					"slug": "h2",
-					"size": "1.5rem"
+					"size": "1.625rem"
 				},
 				{
 					"name": "H3",
 					"slug": "h3",
-					"size": "1.25rem"
+					"size": "1.125rem"
 				},
 				{
 					"name": "Display",
@@ -294,6 +294,52 @@
 				":hover": {
 					"color": {
 						"background": "#CF0000"
+					}
+				}
+			},
+			"textInput": {
+				"color": {
+					"background": "var(--wp--preset--color--not-quite-white)",
+					"text": "var(--wp--preset--color--not-quite-black)"
+				},
+				"border": {
+					"color": "rgba(33, 62, 91, 0.5)",
+					"width": "1px",
+					"style": "solid",
+					"radius": "6px"
+				},
+				"dimensions": {
+					"minHeight": "48px"
+				},
+				"spacing": {
+					"padding": {
+						"top": "12px",
+						"bottom": "12px",
+						"left": "16px",
+						"right": "16px"
+					}
+				}
+			},
+			"select": {
+				"color": {
+					"background": "var(--wp--preset--color--not-quite-white)",
+					"text": "var(--wp--preset--color--not-quite-black)"
+				},
+				"border": {
+					"color": "rgba(33, 62, 91, 0.5)",
+					"width": "1px",
+					"style": "solid",
+					"radius": "6px"
+				},
+				"dimensions": {
+					"minHeight": "48px"
+				},
+				"spacing": {
+					"padding": {
+						"top": "12px",
+						"bottom": "12px",
+						"left": "16px",
+						"right": "16px"
 					}
 				}
 			}
