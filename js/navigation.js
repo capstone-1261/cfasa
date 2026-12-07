@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
 		btn.setAttribute("aria-controls", submenuId);
 		btn.setAttribute("aria-label", `Toggle ${link.textContent.trim()} submenu`);
 		btn.innerHTML =
-			'<svg class="arrow nav-icon" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="m9.75 5.486.763.763-3.221 3.2243h2.4197l-.0063 1.0407H5.4883V6.2937h1.047L6.529 8.7103z" fill="#ffd02d"/><path id="dropdown-menu-indicator-icon-outer-ring" d="M8 1c3.866 0 7 3.134 7 7-.0006 3.8655-3.1343 7-7 7s-6.9995-3.1345-7-7c0-3.866 3.134-7 7-7M1.237 8c0-3.7371 3.0304-6.7676 6.7676-6.7676C11.7412 1.233 14.7699 4.2632 14.7699 8c-.0006 3.7364-3.0289 6.7648-6.7653 6.7653-3.7368 0-6.767-3.0286-6.7676-6.7653" fill-rule="evenodd" clip-rule="evenodd" fill="#0c2542"/></svg>';
+			'<svg class="arrow nav-icon" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path d="m9.75 5.486.763.763-3.221 3.2243h2.4197l-.0063 1.0407H5.4883V6.2937h1.047L6.529 8.7103z" fill="#ffd02d"/><path id="dropdown-menu-indicator-icon-outer-ring" d="M8 1c3.866 0 7 3.134 7 7-.0006 3.8655-3.1343 7-7 7s-6.9995-3.1345-7-7c0-3.866 3.134-7 7-7M1.237 8c0-3.7371 3.0304-6.7676 6.7676-6.7676C11.7412 1.233 14.7699 4.2632 14.7699 8c-.0006 3.7364-3.0289 6.7648-6.7653 6.7653-3.7368 0-6.767-3.0286-6.7676-6.7653" fill-rule="evenodd" clip-rule="evenodd" fill="#ffd02d"/></svg>';
 
 		const itemRow = document.createElement("div");
 		itemRow.className = "menu-item-row";

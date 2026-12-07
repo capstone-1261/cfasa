@@ -865,6 +865,10 @@ nav.main-navigation.is-mobile-open .menu-item-row {
   a {
     padding: 0 0 0 0.5rem;
   }
+
+  a:hover {
+    color: var(--wp--preset--color--not-quite-white);
+  }
 }
 
 nav.main-navigation.is-mobile-open .menu-item-row > a {
@@ -921,6 +925,12 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
   font-style: normal;
   font-weight: 700;
   font-size: 14px;
+
+}
+
+.nav-menu div.menu-item-row a:hover{
+
+  color: var(--wp--preset--color--yellow-cfasa);
 }
 
 
@@ -936,13 +946,6 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
   cursor: pointer;
 }
 
-.submenu-toggle span {
-  display: inline-block;
-  transition: transform 0.2s ease;
-  color: var(--wp--preset--color--cyan-cfasa);
-  font-size: 1.6rem;
-}
-
 .submenu-toggle[aria-expanded="true"] svg.arrow {
   transform: rotate(-45deg);
   color: var(--wp--preset--color--yellow-cfasa)
@@ -952,12 +955,15 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
 .nav-menu .sub-menu {
   display: none;
   width: 100%;
-  background-color: var(--wp--preset--color--faded-navy-blue-cfasa);
-  border: 1px solid var(--wp--preset--color--yellow-cfasa);
+  background-color: #000f2091;
   border-radius: 26px;
   padding-top: var(--wp--preset--spacing--small);
+  box-shadow: inset 0px 4px 13.5px rgba(0, 0, 0, 0.09); 
+  background: #0a203aec;
+  backdrop-filter: blur(10px);
 }
 
+/* (#030214, #032970) padding-box */
 .nav-menu li.is-open > .sub-menu {
   display: block;
 }
@@ -971,6 +977,7 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
   letter-spacing: 0.03em;
   font-weight: 400;
 }
+
 
 /* Navigation - Small Screens up to 929px */
 @media (max-width: 929px) {
@@ -990,14 +997,15 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
     width: 100%;
   }
 
-  nav.main-navigation.is-mobile-open .menu-item-row > a,
+  /* Not needed in mobile view */
+  /* nav.main-navigation.is-mobile-open .menu-item-row > a,
   nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has-children) > a {
     min-width: 0;
     font-size: 1rem;
     line-height: 1.4;
     white-space: normal;
     overflow-wrap: normal;
-  }
+  } */
 
   nav.main-navigation.is-mobile-open .submenu-toggle {
     min-width: 44px;
@@ -1077,8 +1085,8 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
   }
 
   ul.sub-menu li.menu-item:hover {
-    background-color: var(--wp--preset--color--faded-navy-blue-cfasa);
-    box-shadow: inset 0px 4px 13.5px rgba(0, 0, 0, 0.07);
+    background-color: #0C2542;
+    border-bottom: 1px solid var(--wp--preset--color--yellow-cfasa);
   }
 
   ul.sub-menu li.menu-item a {
@@ -1097,9 +1105,7 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
     position: absolute;
     top: 100%;
     width: max-content;
-    min-width: 12rem;
     max-width: 90vw;
-    background: var(--wp--preset--color--navy-blue-cfasa);
     border-radius: 0px 0px 24px 24px;
     z-index: 100;
     box-shadow: 0px 16px 27px rgba(0, 0, 0, 0.09);
