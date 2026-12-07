@@ -3,6 +3,16 @@
 
 
 <main class="home-page">
+    <section class="hero-section">
+        <div class="hero-content flex-row">
+            <div>
+                <h1 class="tiny-hint eyebrow">Centre for Autism Services Alberta</h1>
+                <h2>Offering Programs and Services in Edmonton and Calgary</h2>
+            </div>
+            
+            <a href="/about-us" class="primary-btn primary-btn-light">Learn More</a>
+        </div>
+    </section>
 
     <section class="featured-events">
         <div class="section-heading">
