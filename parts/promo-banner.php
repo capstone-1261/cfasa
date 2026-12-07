@@ -1,5 +1,10 @@
+<?php ob_start(); ?>
 <!-- wp:cover {"url":"http://localhost:10016/wp-content/uploads/2026/11/teal-slide-volunteers-1-1024x373.jpg","id":137,"hasParallax":true,"dimRatio":30,"overlayColor":"cyan-cfasa-dark","isUserOverlayColor":true,"minHeight":272,"minHeightUnit":"px","sizeSlug":"large","metadata":{"name":"Promo Banner Background Image"},"align":"center","style":{"color":{"duotone":"unset"},"spacing":{"blockGap":"0rem"}},"layout":{"type":"default"}} -->
-<div class="promo-banner wp-block-cover aligncenter has-parallax" style="min-height:272px"><div class="wp-block-cover__image-background wp-image-137 size-large has-parallax" style="background-position:50% 50%;background-image:url(http://localhost:10016/wp-content/uploads/2026/11/teal-slide-volunteers-1-1024x373.jpg)"></div><span aria-hidden="true" class="wp-block-cover__background has-cyan-cfasa-dark-background-color has-background-dim-30 has-background-dim"></span><div class="wp-block-cover__inner-container"><!-- wp:group {"metadata":{"name":"Promo Banner Content"},"className":"alignwide","style":{"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"},"margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"},"blockGap":"var:preset|spacing|0"},"@mobile":{"spacing":{"blockGap":"var:preset|spacing|base"}},"css":"max-width: 1400px;"},"layout":{"type":"constrained"}} -->
+<div class="promo-banner wp-block-cover aligncenter has-parallax" style="min-height:272px">
+  <div class="wp-block-cover__image-background wp-image-137 size-large has-parallax" style="background-position:50% 50%;background-image:url('<?php echo esc_url( get_theme_file_uri( 'img/teal-slide-volunteers-1.jpg' ) ); ?>')">
+</div>
+<span aria-hidden="true" class="wp-block-cover__background has-cyan-cfasa-dark-background-color has-background-dim-30 has-background-dim"></span>
+<div class="wp-block-cover__inner-container"><!-- wp:group {"metadata":{"name":"Promo Banner Content"},"className":"alignwide","style":{"spacing":{"padding":{"top":"0px","bottom":"0px","left":"0px","right":"0px"},"margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"},"blockGap":"var:preset|spacing|0"},"@mobile":{"spacing":{"blockGap":"var:preset|spacing|base"}},"css":"max-width: 1400px;"},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignwide has-custom-css" style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0);padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px"><!-- wp:heading {"metadata":{"name":"Promo Banner Title","bindings":{"__default":{"source":"core/pattern-overrides"}}},"className":"display","style":{"elements":{"link":{"color":{"text":"var:preset|color|white"}}},"typography":{"fontStyle":"normal","fontWeight":"900"},"@tablet":{"typography":{"fontSize":"var:preset|font-size|display-mobile"}},"@mobile":{"typography":{"fontSize":"var:preset|font-size|display-mobile"}}},"textColor":"white","fontSize":"display","fontFamily":"montserrat"} -->
 <h2 class="wp-block-heading display has-white-color has-text-color has-link-color has-montserrat-font-family has-display-font-size" style="font-style:normal;font-weight:900">FALL PROGRAMS NOW OPEN</h2>
 <!-- /wp:heading -->
@@ -15,3 +20,4 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover -->
+<?php echo do_blocks( ob_get_clean() ); ?>

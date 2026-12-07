@@ -332,7 +332,7 @@ body.cfasa-ps-page .site-header .header-container>.wp-block-group {
 #cfasa-ps .ps-service-image {
   display: block;
   overflow: hidden;
-  aspect-ratio: 2.45 / 1;
+  /* aspect-ratio: 2.45 / 1; */
   background: #d8e9e9;
 }
 
