@@ -35,25 +35,148 @@
     </section>
 
     <section class="careers-content">
+
         <div class="openings-title">
             <h2>CURRENT OPENINGS</h2>
         </div>
-            <div class="openings">
-                <div class="openings-split">
-                    <div class="openings-edmonton">
-                        <h3>Edmonton</h3>
-        
-                        /* ACF go here */
-                    </div>
-        
-                    <div class="openings-calgary">
-                        <h3>Calgary</h3>
-        
-                        /* ACF go here */
-                    </div>
+
+        <div class="openings">
+
+            <div class="openings-split">
+
+                <!-- Edmonton Openings -->
+                <div class="openings-edmonton">
+
+                    <h3>Edmonton</h3>
+
+                    <?php
+                    $args = array(
+                        'post_type' => 'career',
+                        'posts_per_page' => -1,
+                        'meta_query' => array(
+                            array(
+                                'key' => 'career_city',
+                                'value' => 'Edmonton',
+                                'compare' => '='
+                            )
+                        )
+                    );
+
+                    $careers = new WP_Query($args);
+                    ?>
+
+                    <?php if ($careers->have_posts()) : ?>
+
+                        <?php while ($careers->have_posts()) : $careers->the_post(); ?>
+
+                            <div class="career-listing">
+
+                                <h4 class="career-title">
+                                    <a href="<?php the_permalink(); ?>">
+                                        <?php the_title(); ?>
+                                    </a>
+                                </h4>
+
+                                <div class="career-tags">
+
+                                    <div class="label-tag">
+                                        <p class="tag-text">
+                                            <?php echo esc_html(get_field('employment_type')); ?>
+                                        </p>
+                                    </div>
+
+                                    <div class="label-tag">
+                                        <p class="tag-text">
+                                            <?php echo esc_html(get_field('position_duration')); ?>
+                                        </p>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        <?php endwhile; ?>
+
+                    <?php else : ?>
+
+                        <p>No current openings in Edmonton.</p>
+
+                    <?php endif; ?>
+
+                    <?php wp_reset_postdata(); ?>
+
                 </div>
+
+
+                <!-- Calgary Openings -->
+                <div class="openings-calgary">
+
+                    <h3>Calgary</h3>
+
+                    <?php
+                    $args = array(
+                        'post_type' => 'career',
+                        'posts_per_page' => -1,
+                        'meta_query' => array(
+                            array(
+                                'key' => 'career_city',
+                                'value' => 'Calgary',
+                                'compare' => '='
+                            )
+                        )
+                    );
+
+                    $careers = new WP_Query($args);
+                    ?>
+
+                    <?php if ($careers->have_posts()) : ?>
+
+                        <?php while ($careers->have_posts()) : $careers->the_post(); ?>
+
+                            <div class="career-listing">
+
+                                <h4 class="career-title">
+                                    <a href="<?php the_permalink(); ?>">
+                                        <?php the_title(); ?>
+                                    </a>
+                                </h4>
+                                
+
+                                <div class="career-tags">
+
+                                    <div class="label-tag">
+                                        <p class="tag-text">
+                                            <?php echo esc_html(get_field('employment_type')); ?>
+                                        </p>
+                                    </div>
+
+                                    <div class="label-tag">
+                                        <p class="tag-text">
+                                            <?php echo esc_html(get_field('position_duration')); ?>
+                                        </p>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        <?php endwhile; ?>
+
+                    <?php else : ?>
+
+                        <p>No current openings in Calgary.</p>
+
+                    <?php endif; ?>
+
+                    <?php wp_reset_postdata(); ?>
+
+                </div>
+
             </div>
-        </section>
+
+        </div>
+
+    </section>
 
         <section class="careers-cta">
             <div class="decorative-circles">
