@@ -1789,17 +1789,19 @@ main {
 
 .fundraising-event-card {
     display: flex;
+    width: 100%;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    align-self: stretch;
+    align-items: stretch;
     border-radius: 24px;
     border: 1px solid #000;
     box-shadow: 0 16px 27px 0 rgba(0, 0, 0, 0.09);
+    overflow: hidden;
 }
 
 .fundraising-event-card-main {
     display: flex;
+    width: 100%;
     align-items: stretch;
     gap: 32px;
 }
@@ -1808,10 +1810,11 @@ main {
     display: flex;
     padding: 64px 32px 32px 32px;
     flex-direction: column;
-    justify-content: flex-end;
+    justify-content: flex-start;
     align-items: flex-start;
     gap: 16px;
     flex: 1 0 0;
+    min-width: 0;
 }
 
 .fundraising-event-card-title {
@@ -1853,13 +1856,15 @@ main {
 .fundraising-event-card-image {
     flex: 1 1 0;
     min-width: 0;
+    align-self: stretch;
+    display: flex;
 }
 
 .fundraising-event-card-image img {
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: fill;
+    object-fit: cover;
 }
 
 .fundraising-event-card-banner img {
@@ -2090,6 +2095,7 @@ main {
 .single-career {
     padding-bottom: 0 !important;
 }
+
 .single-career .careers-intro {
     display: flex;
     max-width: 100%;
