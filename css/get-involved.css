@@ -20,7 +20,8 @@ main {
 /* cicles */
 
 .fundraising-cta, .sponsorship-cta,
-.careers-cta, .council-cta, .volunteer-cta {
+.careers-cta, .council-cta, .volunteer-cta,
+.single-career-cta {
     position: relative;
     overflow: hidden;
 }
@@ -38,7 +39,8 @@ main {
 }
 
 .fundraising-cta-flex, .sponsorship-cta-flex,
-.careers-cta-flex, .council-cta-flex, .volunteer-cta-flex {
+.careers-cta-flex, .council-cta-flex, .volunteer-cta-flex,
+.single-career-cta .council-cta-flex {
     position: relative;
     z-index: 1;
 }
@@ -72,6 +74,7 @@ main {
     letter-spacing: 3.84px;
     text-transform: uppercase;
 }
+
 
 .donation-head-text p, .careeers-head-text p {
     margin: 0;
@@ -659,7 +662,8 @@ main {
     line-height: 26px;
 }
 
-.sponsorship-cta button, .volunteer-cta button, .council-cta button {
+.sponsorship-cta button, .volunteer-cta button, .council-cta button,
+.single-career-cta button {
     border-radius: 24px;
     background: var(--Navy-Blue-CFASA, #0C2542);
     /* Little Shadow */
@@ -1506,6 +1510,10 @@ main {
     background: var(--White, #FCFDFE);
 }
 
+.openings {
+    width: 100%;
+}
+
 .openings-title {
     display: flex;
     padding: 16px 0;
@@ -1745,26 +1753,27 @@ main {
     margin: 0;
 }
 
-.council-cta-contact p {
+.council-cta-contact p, .single-career-cta-contact p {
     margin: 0;
     text-wrap: nowrap;
 }
 
-.council-cta-contact-spec {
+.council-cta-contact-spec, .single-career-cta-contact-spec {
     display: flex;
     align-items: center;
     gap: 32px;
 
 }
 
-.council-cta-contact-spec p:last-of-type {
+.council-cta-contact-spec p:last-of-type,
+.single-career-cta-contact-spec p:last-of-type {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 10px;
 }
 
-.council-cta-contact h2 {
+.council-cta-contact h2, .single-career-cta-contact h2 {
     margin: 0;
 }
 
@@ -1780,17 +1789,19 @@ main {
 
 .fundraising-event-card {
     display: flex;
+    width: 100%;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    align-self: stretch;
+    align-items: stretch;
     border-radius: 24px;
     border: 1px solid #000;
     box-shadow: 0 16px 27px 0 rgba(0, 0, 0, 0.09);
+    overflow: hidden;
 }
 
 .fundraising-event-card-main {
     display: flex;
+    width: 100%;
     align-items: stretch;
     gap: 32px;
 }
@@ -1799,10 +1810,11 @@ main {
     display: flex;
     padding: 64px 32px 32px 32px;
     flex-direction: column;
-    justify-content: flex-end;
+    justify-content: flex-start;
     align-items: flex-start;
     gap: 16px;
     flex: 1 0 0;
+    min-width: 0;
 }
 
 .fundraising-event-card-title {
@@ -1844,13 +1856,15 @@ main {
 .fundraising-event-card-image {
     flex: 1 1 0;
     min-width: 0;
+    align-self: stretch;
+    display: flex;
 }
 
 .fundraising-event-card-image img {
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: fill;
+    object-fit: cover;
 }
 
 .fundraising-event-card-banner img {
@@ -1944,9 +1958,61 @@ main {
     border-radius: 12px;
 }
 
+/* Career ACF Styling */
+.career-listing {
+    display: flex;
+    padding: 16px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    align-self: stretch;
+    border-radius: 24px;
+    background: var(--White, #FCFDFE);
+}
+
+.career-title {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px;
+    /* 133.333% */
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 0;
+}
+
+.career-title a {
+    text-decoration: none;
+}
+
+.career-tags {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.label-tag {
+    display: flex;
+    padding: 0 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 24px;
+    background: var(--Yellow-CFASA, #FFD02D);
+}
+
+.tag-text {
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 19px;
+    margin: 0;
+}
 
 /* Single Posts CSS */
-
 .single-volunteer-story {
     display: flex;
     padding: 32px;
@@ -2024,6 +2090,214 @@ main {
     padding: 0;
     break-inside: avoid;
 }
+
+/* single posts career css */
+.single-career {
+    padding-bottom: 0 !important;
+}
+
+.single-career .careers-intro {
+    display: flex;
+    max-width: 100%;
+    align-items: flex-end;
+    gap: 32px;
+    align-self: stretch;
+    border-radius: 24px 24px 0 0;
+}
+
+.single-career .careers-head-text h2 {
+    margin-bottom: 0;
+    align-self: stretch;
+    color: var(--Navy-Blue-CFASA, #0C2542);
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 114%;
+    letter-spacing: 3.84px;
+    text-transform: uppercase;
+}
+
+.single-career .single-career-special {
+    color: var(--cyan-darker-legible-on-light-bg, #189696);
+    /* Hero Subtitle */
+    font-family: Montserrat;
+    font-size: 21px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 30px;
+    /* 142.857% */
+}
+
+.single-career .careers-intro p {
+    margin: 0;
+}
+
+.single-career-description {
+    display: flex;
+    padding: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    align-self: stretch;
+}
+
+.single-career-description-title {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-self: stretch;
+}
+
+.single-career-description-title h2 {
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 103%;
+    font-variant: all-small-caps;
+    letter-spacing: 1.08px;
+    padding: 32px;
+    border-bottom: 1px solid var(--cyan-darker-legible-on-light-bg, #189696);
+    margin: 0;
+}
+
+
+.single-career-description-text {
+    display: flex;
+    padding-left: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.single-career-description-text h3 {
+    color: #000;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 20px;
+    margin: 0;
+}
+
+.single-career-description-text p {
+    max-width: 592px;
+    color: #000;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    margin: 0;
+}
+
+.job-description {
+    display: flex;
+    padding: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    align-self: stretch;
+    color: #000;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 36px;
+    letter-spacing: 0.52px;
+}
+
+.job-description p {
+    margin: 0;
+}
+
+.single-career-content .single-career-cta {
+    display: flex;
+    padding: 32px 64px;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    border-radius: 20px;
+    border: 1px solid var(--Cyan-CFASA, #62C6C6);
+    background: #FFF;
+    box-sizing: border-box;
+}
+
+.single-career-cta .decorative-circles {
+    position: absolute;
+    width: 504px;
+    height: 462px;
+    right: -45px;
+    bottom: -165px;
+    background-image: url('../img/decorative-circles.svg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    z-index: 0;
+}
+
+.application-contact {
+    display: flex;
+    padding: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    align-self: stretch;
+}
+
+.application-contact-title {
+    display: flex;
+    width: 100%;
+    padding: 16px 0;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid var(--cyan-darker-legible-on-light-bg, #189696);
+}
+
+.application-contact-title h2 {
+    flex: 1 0 0;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 103%;
+    /* 37.08px */
+    font-variant: all-small-caps;
+    letter-spacing: 1.08px;
+    margin: 0;
+}
+
+.application-contact-form {
+    margin: 0 auto;
+    display: flex;
+    padding: 64px 0 0 0;
+    flex-direction: column;
+    gap: 24px;
+    align-self: stretch;
+    border-radius: 16px;
+}
+
+.application-contact-form-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.application-contact-form-text h3 {
+    color: var(--cyan-darker-legible-on-light-bg, #189696);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 30px;
+    /* 166.667% */
+    letter-spacing: 0.18px;
+    margin: 0;
+}
+
+.application-contact-form-text h4 {
+    color: var(--Navy-Blue-CFASA, #0C2542);
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 800;
+    line-height: 32px;
+    /* 133.333% */
+    margin: 0;
+}
+
 
 /* 
 Queries
@@ -2637,7 +2911,7 @@ Queries
 
     /* Careers CTA */
     .careers-cta, .volunteer-cta,
-    .council-cta {
+    .council-cta, .single-career-cta {
         padding: 24px;
         gap: 24px;
         width: 100%;
@@ -2645,7 +2919,7 @@ Queries
     }
 
     .careers-cta-text-info, .volunteer-cta-text-info,
-    .council-cta-text-info {
+    .council-cta-text-info, .single-career-cta-text-info {
         flex-direction: column;
         align-items: flex-start;
         gap: 16px;
@@ -2658,20 +2932,20 @@ Queries
     }
 
     .careers-cta-flex, .volunteer-cta-flex,
-    .council-cta-flex {
+    .council-cta-flex, .single-career-cta-flex {
         flex-direction: column;
         align-items: flex-start;
         gap: 24px;
     }
 
     .careers-cta-contact, .volunteer-cta-contact,
-    .council-cta-contact {
+    .council-cta-contact, .single-career-cta-contact {
         width: 100%;
         min-width: 0;
     }
 
     .careers-cta-contact p, .volunteer-cta-contact p,
-    .council-cta-contact p {
+    .council-cta-contact p, .single-career-cta-contact p {
         white-space: normal;
         overflow-wrap: anywhere;
     }

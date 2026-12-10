@@ -231,5 +231,22 @@ if (file_exists($about_core)) {
     require_once $about_core;
 }
 
+function cfasab_get_involved_styles() {
+
+    if (is_post_type_archive('career') || is_singular('career')) {
+
+        wp_enqueue_style(
+            'get-involved-css',
+            get_template_directory_uri() . '/css/get-involved.css',
+            array(),
+            filemtime(get_template_directory() . '/css/get-involved.css')
+        );
+
+    }
+
+}
+
+add_action('wp_enqueue_scripts', 'cfasab_get_involved_styles');
+
 
 
