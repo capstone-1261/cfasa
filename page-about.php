@@ -1,7 +1,6 @@
 <?php get_header(); ?>
 <main id="cfasa-about">
 
-    <?php get_template_part('parts/jump-to-page-nav'); ?>
     <section class="cau-landing-hero"
         style="--cau-landing-image:url('<?php echo esc_url(cfasa_about_asset('hero.png')); ?>')">
         <div class="cau-shell cau-landing-grid">

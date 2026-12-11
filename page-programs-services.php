@@ -6,44 +6,6 @@ get_header();
 <main class="cfasa-ps" data-page="programs-services" id="cfasa-ps">
  <span id="ps-top">
  </span>
- <nav aria-label="Programs and Services section navigation" class="ps-jump">
-  <div class="ps-shell">
-   <div class="ps-jump-top">
-    <a class="ps-jump-brand" href="<?php echo esc_url( home_url( '/programs-services/' ) ); ?>">
-     Programs &amp; Services
-    </a>
-    <span class="ps-jump-caption">
-     Jump to page
-    </span>
-   </div>
-   <div class="ps-jump-links">
-    <a href="<?php echo esc_url( home_url( '/programs-services/early-childhood-services/' ) ); ?>" title="Early Childhood Services (Edmonton and Calgary)">
-     Early Childhood
-    </a>
-    <a href="<?php echo esc_url( home_url( '/programs-services/professional-services/' ) ); ?>" title="Professional Services">
-     Professional
-    </a>
-    <a href="<?php echo esc_url( home_url( '/programs-services/diagnostic-services/' ) ); ?>" title="Diagnostic Services">
-     Diagnostic
-    </a>
-    <a href="<?php echo esc_url( home_url( '/programs-services/community-social-recreation-programs/' ) ); ?>" title="Community, Social, &amp; Recreation Programs">
-     Social Programs
-    </a>
-    <a href="<?php echo esc_url( home_url( '/programs-services/independent-living-skills-employment/' ) ); ?>" title="Independent Living Skills &amp; Employment">
-     Living Skills
-    </a>
-    <a href="<?php echo esc_url( home_url( '/programs-services/inclusive-post-secondary-education-services/' ) ); ?>" title="Inclusive Post-Secondary Education Services (IPSE)">
-     IPSE
-    </a>
-    <a href="<?php echo esc_url( home_url( '/programs-services/summer-programming/' ) ); ?>" title="Summer Programming">
-     Summer Programs
-    </a>
-    <a href="<?php echo esc_url( home_url( '/programs-services/rent-our-kitchen-space/' ) ); ?>" title="Rent Our Kitchen Space!">
-     Kitchen Rental
-    </a>
-   </div>
-  </div>
- </nav>
  <header class="ps-hero" style="--ps-hero-image:url(<?php echo esc_url( get_stylesheet_directory_uri() ); ?>/img/hero.png)">
   <div class="ps-shell ps-hero-inner">
    <div class="ps-breadcrumb">

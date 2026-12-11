@@ -17,6 +17,16 @@
        Programs & Services Page uses programs-nav menu,
        Get Involved Page uses involved-nav menu -->
       <?php
+        $get_involved_page = get_page_by_path('get-involved');
+        $is_get_involved_page = is_page('get-involved') || (
+          $get_involved_page &&
+          in_array(
+            (int) $get_involved_page->ID,
+            get_post_ancestors(get_queried_object_id()),
+            true
+          )
+        );
+
         if (is_page('about')) {
           wp_nav_menu(array(
             'theme_location' => 'about-nav',
@@ -31,7 +41,7 @@
             'menu_class' => 'sub-nav-menu',
             'fallback_cb' => false
           ));
-        } elseif (is_page('get-involved')) {
+        } elseif ($is_get_involved_page) {
           wp_nav_menu(array(
             'theme_location' => 'involved-nav',
             'container' => true,
