@@ -388,8 +388,8 @@ PAGE: HOME / FRONT-PAGE
     display: flex;
     background:
       linear-gradient(rgba(12, 37, 66, 0.55), rgba(12, 37, 66, 0.55)),
-      url("/wp-content/themes/cfasab-theme/img/hero.png") no-repeat bottom right;
-    background-attachment: fixed;
+      url("/wp-content/themes/cfasab-theme/img/hero.png") no-repeat center right;
+
     background-size: cover;
     min-height: 14vh;
     background-color: #0c2542b0;
@@ -1524,14 +1524,23 @@ Sub-Navigation Styles (Jump-to-page links)
 div.sub-navigation-container {
   display: flex;
   flex-direction: row;
-  align-items: baseline;
+  align-items: flex-end;
   justify-content: space-between;
   background-color: var(--wp--preset--color--navy-blue-cfasa);
   color: var(--wp--preset--color--white) !important;
   width: 100%;
   border-bottom: 1px solid var(--wp--preset--color--yellow-cfasa);
-  padding: 0 1rem 1rem 1rem;
+
   margin:0;
+
+  .sub-navigation-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 0.5rem;
+    width: 98%;
+  }
 
   h2.parent-page-title {
     color: var(--wp--preset--color--white) !important;
@@ -1617,7 +1626,7 @@ div.sub-navigation-container {
 
   @media (min-width: 781px) {
     flex-direction: column;
-    border-bottom: 0; 
+    border-bottom: 0;
 
     div.sub-navigation-label {
       width: 100%;
@@ -1630,7 +1639,8 @@ div.sub-navigation-container {
     }
 
     div.sub-navigation-wrapper {
-      width: 100%;
+      width: 98%;
+      align-items: flex-start;
       ul.sub-nav-menu{
         width: 100%;
         justify-content: space-between;

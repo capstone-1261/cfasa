@@ -1,5 +1,5 @@
 <div class="sub-navigation-container">
-  <h2 class="parent-page-title"><?php echo get_the_title(); ?></h2>
+
   <div class="sub-navigation-wrapper">
     <div class="sub-navigation-label">
       <span class="tiny-hint">Jump to Page</span>
