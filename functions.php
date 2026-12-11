@@ -175,6 +175,18 @@ function theme_enqueue_scripts() {
 }
 add_action( 'wp_enqueue_scripts', 'theme_enqueue_scripts' );
 
+//Enque the JavaScript file for info rows component functionality to auto-adjust the opacity of the svg circles based on the number of info rows
+function theme_enqueue_info_rows() {
+  wp_enqueue_script(
+    'component-info-rows',
+    get_template_directory_uri() . '/js/component-info-rows.js',
+    array(),
+    filemtime(get_template_directory() . '/js/component-info-rows.js'),
+    true
+  );
+}
+add_action( 'wp_enqueue_scripts', 'theme_enqueue_info_rows' );
+
 
 // Eventin Template Builder Integration
     //Feeds the event's _thumbnail_id directly to cover. When the Cover block inside Template Builder asks for _thumbnail_id, this filter hands it the image url from the active event, preserving the navy-blue-cfasa overlay.

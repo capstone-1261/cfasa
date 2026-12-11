@@ -69,7 +69,7 @@
         },
         {
             "key": "field_6b12fce68c4b6",
-            "label": "Workshop Year",
+            "label": "Workshop Date",
             "name": "workshop_year",
             "aria-label": "",
             "type": "date_picker",
@@ -84,7 +84,7 @@
             "display_format": "Y",
             "return_format": "Y",
             "first_day": 1,
-            "default_to_current_date": 1,
+            "default_to_current_date": 0,
             "allow_in_bindings": 0
         }
     ],
@@ -124,5 +124,5 @@
     "display_title": "",
     "enable_acf_abilities": 0,
     "ai_description": "",
-    "modified": 1796407521
+    "modified": 1796937480
 }
