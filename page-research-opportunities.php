@@ -1,15 +1,13 @@
 <?php get_header(); ?>
 <?php get_template_part( 'parts/hero-banner-minimal' ); ?>
-<?php get_the_content(); ?>
 <main>
 
-
-
-<section class="research-opportunities">
-  <div class="">
-      <p>At CFASA, we value research that deepens understanding and improves the lives of Autistic people, neurodivergent people, families, and communities. We are glad to support researchers whose work aligns with our values and purpose.</p>
-
-  <p>All research requests are reviewed internally to ensure they align with our organizational values.</p>
+<section class="research-opportunities" aria-label="Research Opportunities">
+  <div class="research-opportunities-intro">
+    <p>At CFASA, we value research that deepens understanding and improves the lives of Autistic people, neurodivergent people, families, and communities.</p>
+    <p>We are glad to support researchers whose work aligns with our values and purpose.</p>
+    <p>All research requests are reviewed internally to ensure they align with our organizational values.</p>
+  </div>
 
   <div class="info-rows">
     <h3>Depending on the project, our support may include:</h3>
@@ -48,19 +46,19 @@
     </div>
 
   </div>
-  </div>
 
 </section>
 
 <section aria-label="How to contact CFASA" class="cta-contact" id="cfasa-cta">
   <div>
-   <h2>
-   Submit a Research Request
-   </h2>
-   <p>
-   To submit a request, please contact <strong>Sharon Randhawa</strong> by email at <strong>randhawa@centreforautismab.ca</strong> with a brief description of your study, its ethics approval status, and the type of support you are seeking. 
-   </p>
+    <h2>
+    Submit a Research Request
+    </h2>
+    <p>
+    To submit a request, please contact <strong>Sharon Randhawa</strong> by email at <strong>randhawa@centreforautismab.ca</strong> with a brief description of your study, its ethics approval status, and the type of support you are seeking. 
+    </p>
   </div>
+
   <div class="cta-contact-items">
    <div class="cta-contact-item">
     <div class="flex-row">
@@ -78,10 +76,6 @@
     </a>
    </div>
   </div>
- </section>
-
-
-
-
+</section>
 
 <?php get_footer(); ?>

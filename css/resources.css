@@ -257,3 +257,18 @@ section.news-and-media {
 
 
 }
+
+/* Research Opportunities Page Styles */
+
+section.research-opportunities {
+  display: flex;
+  flex-direction: row;
+
+}
+
+section.research-opportunities .research-opportunities-intro {
+  flex: 1 1 0;
+  width: 100%;
+  max-width: 592px;
+  margin-right: 2rem;
+}

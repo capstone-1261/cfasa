@@ -835,7 +835,6 @@ Used to enlarge bullet point lists for important information. Has large circle i
   align-items: center;
   gap: 10px;
   color: var(--wp--preset--color--navy-blue-cfasa);
-  text-align: center;
 }
 
 .info-rows .list-item {
