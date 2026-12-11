@@ -24,28 +24,18 @@
 </section>
 
 <section class="volunteer-container">
-    <div class="volunteer-intro">
-        <div class="volunteer-intro-text">
-            <h2>Volunteer</h2>
-            <p class="volunteer-special">We are always recruiting volunteers for many of our programs in Edmonton and Calgary.</p>
-            <p>Learn about areas you may be interested in by visiting the Programs section of our website, then complete our online volunteer application.</p>
-        </div>
-        <div class="volunteer-intro-image">
-             <div class="fundraiser-head-image">
-            <img src="<?php echo get_template_directory_uri(); ?>/img/volunteer-event.png" alt="A volunteer working at an event with children">
-        </div> 
-        </div>
-    </div>
 
     <section class="volunteer-page-content-container">
         <div class="volunteer-page-content">
             <div class="volunteer">
                 <div class="volunteer-paragraph">
+                    
                     <p>We are looking for outgoing volunteers who are passionate about helping to support Autistic children, youth, and young adults. If you share our values and our enthusiasm to empower Autistic individuals and their families to thrive, you will find a great opportunity at CFASA. We welcome the unique contributions volunteers can bring in terms of neurodiversity, education, opinions, culture, ethnicity, race, sex, gender identity and expression, languages spoken, religion, different abilities, sexual orientation, and beliefs.</p>
                     <p>Current university students pursuing careers in Occupational Therapy, Speech-Language Pathology, Behaviour Analysis, Psychology, and Education are highly encouraged to apply – we know that you will gain as much, if not more, from your experience helping individuals with autism as they will gain from your support!</p>
+                    <p>Learn about areas you may be interested in by visiting the Programs section of our website, then complete our online volunteer application.</p>
                 </div>
                 <div class="volunteer-info-rows">
-                    <h3>important Details</h3>
+                    <h3>Important Details</h3>
                     <div class="list-item">
                         <svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 52 52" fill="none">
                         <circle cx="26" cy="26" r="26" fill="#BEEFEB"/>
@@ -90,7 +80,7 @@
 
                 <div class="quote-text">
                     <p>“I love knowing that there is no amount of time, energy, or effort wasted when volunteering because even the littlest things you do can have such a positive impact on the community.”</p>
-                    <p class="quote-special">- MaryamCFASA Volunteer</p>
+                    <p class="quote-special">- Maryam, CFASA Volunteer</p>
                 </div>
     
             </div>
@@ -124,7 +114,9 @@
             </section>
         
             <section class="uni-org">
-                <h2>University Organization</h2>
+                <div class="section-heading">
+                    <span>University Organizations</span>
+                </div>
                 <div class="uni-cards">
                     <div class="uni-card">
                         <div class="uni-card-text">

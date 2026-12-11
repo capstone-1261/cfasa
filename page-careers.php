@@ -22,22 +22,11 @@
 </section>
 
 <section class="careers-container">
-    <section class="careers-intro">
-        <div class="careers-head-text">
-            <h2>Careers</h2>
-            <h3>Our Team is Growing</h3>
-            <p>CFASA is expanding!</p>
-            <p>We pride ourselves on being responsive to the needs of our community. The need for exceptional autism services across Alberta is growing, and so are we!</p>
-        </div>
-        <div class="careers-head-image">
-            <img src="<?php echo get_template_directory_uri(); ?>/img/activity-time.png" alt="An adult doing an activity with a child, representing a their career.">
-        </div>  
-    </section>
 
     <section class="careers-content">
 
-        <div class="openings-title">
-            <h2>CURRENT OPENINGS</h2>
+        <div class="section-heading">
+            <span>Current Openings</span>
         </div>
 
         <div class="openings">

@@ -23,18 +23,10 @@
 
 <section class="fundraising-container">
 
-    <section class="fundraiser-hero">
-        <div class="fundraiser-hero-text">
-            <h2>Fundraisers</h2>
-            <p>Learn about our fundraising events and how you can participate, sponsor, or host an event</p>
-        </div>
-        <div class="fundraiser-head-image">
-            <img src="<?php echo get_template_directory_uri(); ?>/img/team-fundraiser.png" alt="An image of someone giving a gift">
-        </div> 
-    </section>
-
     <section class="fundraiser-gallery">
-        <h2>OUR FUNDRAISING EVENTS</h2>
+        <div class="section-heading">
+            <span>Our Fundraising Events</span>
+        </div>
        
     <?php
     $args = array(
@@ -116,7 +108,9 @@
     ?>
     
     <section class="fundraising-cta-section">
-        <h2>FUNDRAISE FOR THE CENTRE</h2>
+        <div class="section-heading">
+            <span>Fundraise for the Centre</span>
+        </div>
         <div class="fundraising-cta">
             <div class="decorative-circles">
     

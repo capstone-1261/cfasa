@@ -21,21 +21,10 @@
     </div>
 </section>
 
-<section class="sponsorship-container">
-    <section class="sponsorship-head">
-        <div class="sponsorship-head-text">
-            <h2>SPONSORSHIPS & PARTNERSHIPS</h2>
-            <p>Commited and Conected to Your Community</p>
-            <p>Become a Sponsor or Partner!</p>
-        </div>
-        <div class="sponsorship-head-image">
-            <img src="<?php echo get_template_directory_uri(); ?>/img/hands-together-team.png" alt="An image of a group of people putting their hands in a circle like a team">
-        </div>  
-    </section>
     
     <section class="sponsorship-events">
-        <div class="sponsorship-title">
-            <h2>Sponsorship & Partnership Opportunities</h2>
+        <div class="section-heading">
+            <span>Sponsorship & Partnership Opportunities</span>
         </div>
         <div class="sponsorship-and-partnership">
             <div class="sponsorships">
@@ -67,8 +56,9 @@
             </div>
     
         </div>
-    
-        <section class="sponsorship-cta">
+    </section>
+
+    <section class="sponsorship-cta">
                     <div class="decorative-circles">
     
             </div>
@@ -93,9 +83,8 @@
                     <button href="#">Email Us</button>
                 </div>
         </section>
-    </section>
 
-</section>
+
 
 
 <?php get_footer(); ?>

@@ -148,3 +148,43 @@ document.addEventListener("DOMContentLoaded", () => {
 		}
 	});
 });
+
+
+// SUB-NAVIGATION (Jump-to-page links)
+document.addEventListener("DOMContentLoaded", () => {
+	const subNavContainer = document.querySelector(".sub-navigation-container");
+	if (!subNavContainer) return;
+
+	const subNav = subNavContainer.querySelector(".sub-navigation");
+	const subNavToggle = subNavContainer.querySelector(".sub-navigation-toggle");
+	if (!subNav || !subNavToggle) return;
+
+	const setSubNavOpen = (isOpen) => {
+		subNav.classList.toggle("is-open", isOpen);
+		subNavToggle.setAttribute("aria-expanded", String(isOpen));
+	};
+
+	subNavToggle.addEventListener("click", () => {
+		const isOpen = subNavToggle.getAttribute("aria-expanded") === "true";
+		setSubNavOpen(!isOpen);
+	});
+
+	subNavContainer.addEventListener("keydown", (event) => {
+		if (event.key === "Escape" && subNav.classList.contains("is-open")) {
+			setSubNavOpen(false);
+			subNavToggle.focus();
+		}
+	});
+
+	subNav.addEventListener("click", (event) => {
+		if (event.target instanceof Element && event.target.closest("a")) {
+			setSubNavOpen(false);
+		}
+	});
+
+	document.addEventListener("click", (event) => {
+		if (!subNavContainer.contains(event.target)) {
+			setSubNavOpen(false);
+		}
+	});
+});

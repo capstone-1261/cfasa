@@ -43,12 +43,12 @@ section {
   text-transform: uppercase;
   letter-spacing: .16em;
   font-family: Montserrat, Arial, sans-serif;
-  color: var(--ps-navy);
+  color: var(--wp--preset--color--navy-blue-cfasa);
   font-weight: 800;
   font-size: 12px;
 }
 
-.section-heading::after {
+section div.section-heading::after {
   content: "";
   flex: 1;
   height: 1px;
@@ -770,6 +770,26 @@ PAGE: Events & Workshops
   color: var(--wp--preset--color--faded-navy-blue-cfasa);
   background-color: var(--wp--preset--color--cyan-cfasa);
 } */
+
+/* 
+==========================
+COMPONENT: Hero Banner Minimal
+========================== 
+*/
+/* div.hero-banner .wp-block-cover {
+  min-height: 200px;
+}
+
+
+div.hero-banner .wp-block-cover__inner-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: min(calc(100% - 2rem), 1400px);
+  margin-inline: auto;
+  padding: var(--wp--preset--spacing--x-large) 0;
+} */
+
 
 
 /* 
@@ -1494,6 +1514,164 @@ nav.main-navigation.is-mobile-open ul.nav-menu > li.menu-item:not(.menu-item-has
     transition: none;
   }
 } 
+
+/* 
+==========================
+Sub-Navigation Styles (Jump-to-page links)
+========================== 
+*/
+
+div.sub-navigation-container {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: space-between;
+  background-color: var(--wp--preset--color--navy-blue-cfasa);
+  color: var(--wp--preset--color--white) !important;
+  width: 100%;
+  border-bottom: 1px solid var(--wp--preset--color--yellow-cfasa);
+  padding: 0 1rem 1rem 1rem;
+  margin:0;
+
+  h2.parent-page-title {
+    color: var(--wp--preset--color--white) !important;
+    letter-spacing: 0.03em;
+  }
+
+  .sub-navigation-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+    text-wrap: nowrap;
+
+  }
+
+  .sub-navigation-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+
+    svg {
+      display: block;
+      transition: transform 0.2s ease;
+    }
+
+    &[aria-expanded="true"] svg {
+      transform: rotate(180deg);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--wp--preset--color--yellow-cfasa);
+      outline-offset: 2px;
+      border-radius: 50%;
+    }
+  }
+
+  .sub-navigation-label span.tiny-hint {
+    font-family: 'Montserrat';
+    font-size: 13px;
+    color: var(--wp--preset--color--white);
+    letter-spacing: 0.03em;
+  }
+
+  nav.sub-navigation ul.sub-nav-menu {
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    margin: 0;
+    padding-top: 1rem;
+    align-items: flex-end;
+
+    li.menu-item {
+      height: 44px;
+      a {
+        text-decoration: none;
+        color: var(--wp--preset--color--white) !important;
+        font-family: 'Montserrat';
+        font-size: 14px;
+        letter-spacing: 0.03em;
+        display: inline-block;
+        height: 100%;
+        align-content: center;
+      }
+
+      a:hover {
+        color: var(--wp--preset--color--yellow-cfasa) !important;
+      }
+    }
+  }
+
+  nav.sub-navigation.is-collapsible:not(.is-open) {
+    ul.sub-nav-menu {
+      display: none;
+    }
+  }
+
+  @media (min-width: 781px) {
+    flex-direction: column;
+    border-bottom: 0; 
+
+    div.sub-navigation-label {
+      width: 100%;
+      justify-content: flex-start;
+      border-bottom: 1px solid var(--wp--preset--color--yellow-cfasa);
+
+      span.tiny-hint {
+        color: var(--wp--preset--color--yellow-cfasa);
+      }
+    }
+
+    div.sub-navigation-wrapper {
+      width: 100%;
+      ul.sub-nav-menu{
+        width: 100%;
+        justify-content: space-between;
+        gap: var(--wp--preset--spacing--large);
+
+      }
+      
+
+    }
+  
+
+
+
+    .sub-navigation-toggle {
+      display: none;
+    }
+
+    .sub-navigation-label {
+      justify-content: flex-start;
+    }
+
+    nav.sub-navigation.is-collapsible ul.sub-nav-menu {
+      flex-direction: row;
+      gap: auto;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 0;
+      width: 100%;
+      
+    }
+
+    nav.sub-navigation.is-collapsible:not(.is-open) ul.sub-nav-menu {
+      display: flex;
+    }
+  }
+}
+
+
+
+
+
 
 /* 
 ==========================

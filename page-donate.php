@@ -22,16 +22,6 @@
 </section>
 
 <section class="donation-container">
-        <section class="donation-intro">
-            <div class="donation-head-text">
-                <h2>Donate</h2>
-                <p class="blue-highlight">Our work is made possible by the generosity of our donors, sponsors, and partners.</p>
-                <p>Make a general donation or contribute to a fundraising campaign or event in support of the Centre for Autism Services Alberta programs or services.</p>
-            </div>
-            <div class="donation-head-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/img/give-donation-intro.png" alt="An image of someone giving a gift">
-            </div>  
-        </section>
     
     <section class="donating-section">
         <div class="donation-secondary">
@@ -49,8 +39,11 @@
         </div>
 
         <div class="donation-card-section">
-            <div class="donation-card-section-title">
-                <h2>MAKE A DONATION TODAY!</h2>
+            <div class="section-heading">
+                <span>Make a Donation Today</span>
+            </div>
+            <div>
+                <p>Make a general donation or contribute to a fundraising campaign or event in support of the Centre for Autism Services Alberta programs or services.</p>
             </div>
             <div class="donation-cards">
                 <div class="donation-card card-yellow">

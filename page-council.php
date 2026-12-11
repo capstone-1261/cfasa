@@ -22,19 +22,9 @@
 
 <section class="council-container">
 
-<section class="donation-intro council-intro">
-            <div class="donation-head-text">
-                <h2>Neurodiversity Advisory Councils</h2>
-                <p class="blue-highlight">(NAC)</p>
-                <p>The Neurodiversity Advisory Councils (NAC) are groups of people with lived or living experience who help guide the work of CFASA.</p>
-            </div>
-            <div class="donation-head-image council-head-image">
-                <img src="<?php echo get_template_directory_uri(); ?>/img/council-chart.png" alt="A chart showing the breakdown of the Neurodiversity Advisory Council">
-            </div>  
-        </section>
-
     <section class="council-info-blocks">
         <div class="council-info-blocks-text">
+            <p>The Neurodiversity Advisory Councils (NAC) are groups of people with lived or living experience who help guide the work of CFASA.</p>
             <p>Our leadership team does not yet fully reflect the diversity we strive for; the NAC extends leadership to include more voices. The NAC provides direct insight and guidance to ensure our programs reflect Neurodiversity-Affirming Practices and our dedication to diversity, equity, and inclusion. Their input helps us provide high-quality support to Autistic and neurodivergent people, ensuring dignity, safety, and respect for physical, emotional, and social boundaries. We listen to feedback, adapt our supports, and continuously learn to strengthen our commitments.</p>
         </div>
 
